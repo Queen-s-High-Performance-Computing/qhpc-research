@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+*.hprof
+edb_*.exe
+build-out.txt
+login-out.txt
+login-err.txt

@@ -1,0 +1,2005 @@
+<!DOCTYPE html>
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>:root{color-scheme:light}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}</style></head><body>
+<title>QHPC 2026–27 Comprehensive Operating Plan</title>
+<style>
+  :root {
+    --paper:      #FBFAF7;
+    --paper-2:    #F2F0EA;
+    --paper-3:    #E9E6DD;
+    --rule:       #DDD9CE;
+    --ink:        #1A1C21;
+    --ink-2:      #4A5060;
+    --ink-3:      #767D8C;
+    --gold:       #8A6414;
+    --gold-soft:  #F0E4C4;
+    --blue:       #1F3A5F;
+    --blue-soft:  #E2E8F1;
+    --flag:       #8E2F22;
+    --flag-soft:  #F6E3DE;
+    --good:       #2C5F45;
+    --good-soft:  #E0EDE5;
+    --violet:     #5B3F8C;
+    --violet-soft:#EDE6F5;
+
+    --display: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --body: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --mono: ui-monospace, "Cascadia Mono", "SF Mono", "Segoe UI Mono", Consolas, "Liberation Mono", monospace;
+
+    --measure: 68ch;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper:     #101218;  --paper-2: #181B23;  --paper-3: #1F232D;
+      --rule:      #2C313D;
+      --ink:       #E8E6E0;  --ink-2:   #A9B0BF;  --ink-3:   #79808F;
+      --gold:      #D9AC48;  --gold-soft: #2E2716;
+      --blue:      #8FB3E0;  --blue-soft: #182333;
+      --flag:      #E08A76;  --flag-soft: #2E1C18;
+      --good:      #74BC97;  --good-soft: #16261E;
+      --violet:    #C3A8EE;  --violet-soft: #241C33;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper:     #101218;  --paper-2: #181B23;  --paper-3: #1F232D;
+    --rule:      #2C313D;
+    --ink:       #E8E6E0;  --ink-2:   #A9B0BF;  --ink-3:   #79808F;
+    --gold:      #D9AC48;  --gold-soft: #2E2716;
+    --blue:      #8FB3E0;  --blue-soft: #182333;
+    --flag:      #E08A76;  --flag-soft: #2E1C18;
+    --good:      #74BC97;  --good-soft: #16261E;
+    --violet:    #C3A8EE;  --violet-soft: #241C33;
+  }
+  :root[data-theme="light"] {
+    --paper:     #FBFAF7;  --paper-2: #F2F0EA;  --paper-3: #E9E6DD;
+    --rule:      #DDD9CE;
+    --ink:       #1A1C21;  --ink-2:   #4A5060;  --ink-3:   #767D8C;
+    --gold:      #8A6414;  --gold-soft: #F0E4C4;
+    --blue:      #1F3A5F;  --blue-soft: #E2E8F1;
+    --flag:      #8E2F22;  --flag-soft: #F6E3DE;
+    --good:      #2C5F45;  --good-soft: #E0EDE5;
+    --violet:    #5B3F8C;  --violet-soft: #EDE6F5;
+  }
+
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 16.5px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap { overflow-x: clip;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
+  .col { max-width: var(--measure); }
+
+  /* ---------- masthead ---------- */
+  .masthead {
+    display: flex; flex-direction: column; gap: 1rem;
+    padding-bottom: 2rem; border-bottom: 2px solid var(--ink);
+  }
+  .kicker {
+    font-family: var(--mono); font-size: 0.72rem;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold);
+  }
+  h1 {
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(2.1rem, 5.5vw, 3.4rem); line-height: 1.08;
+    letter-spacing: -0.015em; text-wrap: balance; max-width: 22ch;
+  }
+  .standfirst {
+    font-family: var(--display);
+    font-size: clamp(1.05rem, 2.2vw, 1.28rem); line-height: 1.5;
+    color: var(--ink-2); max-width: 60ch;
+  }
+  .byline { font-family: var(--mono); font-size: 0.76rem; color: var(--ink-3); line-height: 1.9; }
+
+  /* ---------- toc ---------- */
+  .toc {
+    background: var(--paper-2); padding: 1.4rem 1.6rem;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+    gap: 1.4rem 2rem;
+  }
+  .toc-grp { display: flex; flex-direction: column; gap: 0.3rem; }
+  .toc-grp h4 { margin-bottom: 0.2rem; }
+  .toc a { display: block; font-size: 0.88rem; color: var(--ink-2); text-decoration: none; }
+  .toc a:hover { color: var(--gold); text-decoration: underline; }
+  .toc a .n { font-family: var(--mono); font-size: 0.76rem; color: var(--ink-3); margin-right: 0.5em; }
+
+  /* ---------- part dividers ---------- */
+  .part {
+    display: flex; align-items: baseline; gap: 1rem; flex-wrap: wrap;
+    padding-top: 1.5rem; border-top: 2px solid var(--ink);
+  }
+  .part-n {
+    font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.16em;
+    text-transform: uppercase; color: var(--gold); white-space: nowrap;
+  }
+  .part-t { font-family: var(--display); font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em; }
+  .part-d { font-size: 0.85rem; color: var(--ink-3); }
+
+  /* ---------- sections ---------- */
+  section { display: flex; flex-direction: column; gap: 1.1rem; scroll-margin-top: 1rem; }
+  .sec-head {
+    display: flex; flex-direction: column; gap: 0.3rem;
+    padding-top: 0.4rem; border-top: 1px solid var(--rule);
+  }
+  .sec-head .kicker { color: var(--ink-3); }
+  h2 {
+    font-family: var(--display); font-weight: 600;
+    font-size: clamp(1.45rem, 3vw, 1.95rem); line-height: 1.15;
+    letter-spacing: -0.01em; text-wrap: balance; max-width: 30ch;
+  }
+  h3 { font-family: var(--body); font-weight: 650; font-size: 1.02rem; letter-spacing: -0.005em; margin-top: 0.5rem; }
+  h4 {
+    font-family: var(--mono); font-weight: 600; font-size: 0.73rem;
+    letter-spacing: 0.13em; text-transform: uppercase; color: var(--ink-3);
+  }
+  p { max-width: var(--measure); }
+  strong { font-weight: 650; }
+  em { font-style: italic; }
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+  ul, ol { max-width: var(--measure); padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.4rem; }
+  li::marker { color: var(--ink-3); }
+  code, .mono { font-family: var(--mono); font-size: 0.88em; }
+  code { background: var(--paper-2); padding: 0.1em 0.35em; border-radius: 3px; }
+
+  /* ---------- flags ---------- */
+  .flags { display: flex; flex-direction: column; gap: 0.9rem; max-width: var(--measure); }
+  .flag {
+    display: grid; grid-template-columns: 7.5rem 1fr; gap: 0 1.25rem;
+    padding: 1rem 1.15rem; background: var(--paper-2); border-left: 3px solid var(--flag);
+  }
+  .flag.ok { border-left-color: var(--good); }
+  .flag-tag {
+    font-family: var(--mono); font-size: 0.67rem; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--flag); padding-top: 0.28rem;
+  }
+  .flag.ok .flag-tag { color: var(--good); }
+  .flag-body { display: flex; flex-direction: column; gap: 0.4rem; }
+  .flag-body p { margin: 0; font-size: 0.95rem; }
+  .flag-title { font-weight: 650; font-size: 0.98rem; }
+  @media (max-width: 620px) {
+    .flag { grid-template-columns: 1fr; gap: 0.5rem; }
+    .flag-tag { padding-top: 0; }
+  }
+
+  /* ---------- tables ---------- */
+  .scroller { overflow-x: auto; max-width: 100%; padding-bottom: 0.25rem; }
+  table { border-collapse: collapse; width: 100%; min-width: 44rem; font-size: 0.89rem; }
+  table.wide { min-width: 54rem; }
+  table.xwide { min-width: 64rem; }
+  table.narrow { min-width: 34rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.6rem 0.9rem 0.6rem 0; border-bottom: 1px solid var(--rule); }
+  thead th {
+    font-family: var(--mono); font-weight: 600; font-size: 0.67rem;
+    letter-spacing: 0.11em; text-transform: uppercase; color: var(--ink-3);
+    border-bottom: 1px solid var(--ink-2); white-space: nowrap;
+  }
+  td.date, td.num { font-family: var(--mono); font-size: 0.83rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  td.num { text-align: right; padding-right: 1.2rem; }
+  th.num { text-align: right; padding-right: 1.2rem; }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr.grp td { background: var(--paper-2); font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); padding: 0.4rem 0.9rem; }
+  .pill {
+    display: inline-block; font-family: var(--mono); font-size: 0.65rem;
+    letter-spacing: 0.08em; text-transform: uppercase; padding: 0.16em 0.5em;
+    border-radius: 2px; white-space: nowrap; background: var(--gold-soft); color: var(--gold);
+  }
+  .pill.no { background: var(--flag-soft); color: var(--flag); }
+  .pill.yes { background: var(--good-soft); color: var(--good); }
+  .pill.info { background: var(--blue-soft); color: var(--blue); }
+  .pill.violet { background: var(--violet-soft); color: var(--violet); }
+
+  /* ---------- org chart ---------- */
+  .org {
+    font-family: var(--mono); font-size: 0.79rem; line-height: 1.85;
+    background: var(--paper-2); padding: 1.35rem 1.5rem;
+    overflow-x: auto; white-space: pre; color: var(--ink-2);
+  }
+  .org b { color: var(--ink); font-weight: 600; }
+  .org .new { color: var(--gold); font-weight: 600; }
+  .org .comm { color: var(--violet); font-weight: 600; }
+
+  /* ---------- role cards ---------- */
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+  .card { background: var(--paper-2); padding: 1.05rem 1.2rem; display: flex; flex-direction: column; gap: 0.45rem; }
+  .card h5 { font-size: 0.95rem; font-weight: 650; }
+  .card .role-meta { font-family: var(--mono); font-size: 0.66rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold); }
+  .card .role-meta.comm { color: var(--violet); }
+  .card ul { padding-left: 1.05rem; gap: 0.25rem; }
+  .card li { font-size: 0.87rem; line-height: 1.5; }
+  .card .fit { font-size: 0.78rem; color: var(--ink-3); font-style: italic; margin-top: 0.15rem; }
+
+  /* ---------- topic cards ---------- */
+  .topics { display: flex; flex-direction: column; }
+  .topic { display: grid; grid-template-columns: 1.8rem 1fr; gap: 0 1rem; padding: 0.85rem 0; border-top: 1px dotted var(--rule); }
+  .topic:first-child { border-top: 1px solid var(--ink-2); }
+  .topic-n { font-family: var(--mono); font-size: 0.78rem; color: var(--ink-3); padding-top: 0.15rem; }
+  .topic-b { display: flex; flex-direction: column; gap: 0.3rem; }
+  .topic-b strong { font-size: 0.95rem; }
+  .topic-b p { margin: 0; font-size: 0.88rem; color: var(--ink-2); }
+  .tags { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.15rem; }
+
+  /* ---------- timeline ---------- */
+  .timeline { display: flex; flex-direction: column; }
+  .tl-row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1.5rem; padding: 1.05rem 0; border-top: 1px solid var(--rule); }
+  .tl-row:first-child { border-top: 1px solid var(--ink-2); }
+  .tl-when { font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.04em; color: var(--gold); font-weight: 600; padding-top: 0.12rem; }
+  .tl-when small { display: block; color: var(--ink-3); font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.63rem; margin-top: 0.2rem; }
+  .tl-body { display: flex; flex-direction: column; gap: 0.5rem; }
+  .tl-body ul { gap: 0.35rem; margin: 0; }
+  .tl-body li { font-size: 0.94rem; }
+  @media (max-width: 620px) { .tl-row { grid-template-columns: 1fr; gap: 0.5rem; } }
+
+  /* ---------- checklist ---------- */
+  .checks { display: flex; flex-direction: column; max-width: var(--measure); }
+  .check { display: grid; grid-template-columns: 1.5rem 1fr auto; gap: 0 0.8rem; align-items: baseline; padding: 0.55rem 0; border-bottom: 1px dotted var(--rule); }
+  .check-box { font-family: var(--mono); color: var(--ink-3); font-size: 0.85rem; }
+  .check-who { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+  .check-what { font-size: 0.94rem; }
+
+  /* ---------- callout ---------- */
+  .callout {
+    background: var(--gold-soft); padding: 1.15rem 1.35rem; border-left: 3px solid var(--gold);
+    max-width: var(--measure); display: flex; flex-direction: column; gap: 0.5rem;
+  }
+  .callout.alert { background: var(--flag-soft); border-left-color: var(--flag); }
+  .callout.info { background: var(--blue-soft); border-left-color: var(--blue); }
+  .callout.violet { background: var(--violet-soft); border-left-color: var(--violet); }
+  .callout p { margin: 0; font-size: 0.96rem; }
+  .callout.wide { max-width: none; }
+
+  .ladder { display: flex; flex-direction: column; gap: 0; max-width: var(--measure); }
+  .rung { display: grid; grid-template-columns: 5.5rem 1fr; gap: 0 1.25rem; padding: 0.9rem 0; border-top: 1px solid var(--rule); }
+  .rung:first-child { border-top: 1px solid var(--ink-2); }
+  .rung-yr { font-family: var(--mono); font-size: 0.74rem; color: var(--gold); font-weight: 600; letter-spacing: 0.05em; padding-top: 0.15rem; }
+  .rung-b { display: flex; flex-direction: column; gap: 0.3rem; }
+  .rung-b strong { font-size: 0.96rem; }
+  .rung-b p { margin: 0; font-size: 0.9rem; color: var(--ink-2); }
+
+  /* ---------- values grid ---------- */
+  .values { display: flex; flex-direction: column; gap: 0.9rem; max-width: var(--measure); }
+  .value { padding: 0.9rem 1.1rem; background: var(--paper-2); border-left: 3px solid var(--ink-3); }
+  .value strong { display: block; margin-bottom: 0.2rem; font-size: 0.94rem; }
+  .value p { margin: 0; font-size: 0.88rem; color: var(--ink-2); }
+
+  .footnote { font-size: 0.85rem; color: var(--ink-3); max-width: var(--measure); padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+
+  /* ---------- headline banner ---------- */
+  .headline {
+    display: flex; flex-direction: column; gap: 0.7rem;
+    background: linear-gradient(135deg, var(--violet-soft), var(--gold-soft));
+    border: 1px solid var(--violet); padding: 1.5rem 1.75rem;
+  }
+  .headline .kicker { color: var(--violet); }
+  .headline h3 { font-family: var(--display); font-size: 1.3rem; font-weight: 600; margin: 0; max-width: 42ch; }
+  .headline p { margin: 0; max-width: none; font-size: 0.95rem; }
+  .headline .stats { display: flex; gap: 1.5rem; flex-wrap: wrap; margin-top: 0.3rem; }
+  .headline .stat { display: flex; flex-direction: column; }
+  .headline .stat b { font-family: var(--mono); font-size: 1.15rem; color: var(--violet); }
+  .headline .stat span { font-size: 0.72rem; color: var(--ink-3); text-transform: uppercase; letter-spacing: 0.06em; }
+
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+pre { overflow-x: auto; max-width: 100%; padding: 0.75rem 1rem; background: var(--paper-2); border-radius: 4px; }
+  a, code, em, strong, li, p, td, th, h1, h2, h3, h4 { overflow-wrap: anywhere; word-break: break-word; } </style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker">Queen's High-Performance Computing · 2026–27 · CEO-level plan</div>
+    <h1>The comprehensive operating plan</h1>
+    <p class="standfirst">Everything needed to run QHPC as a real organisation this year: an expanded org chart with room for finance, marketing, and consulting-track hires; a week-by-week calendar built on the grad mentors' own proven Sprint Model; and — new — a full Research Branch with 35 undergrad-approachable topics, a project backlog, and a strategy for QHPC to become the compute backbone of every design team and department at Queen's.</p>
+    <div class="byline">
+      Compiled 29 July 2026 for the incoming executive · Version 3, comprehensive edition<br>
+      Sources: QHPC Transition Manual 2025–26 · the club's own repositories (org charts, strategy documents, the 2025–26 grad-mentor planning deck) · live LinkedIn benchmark of six peer organisations · Queen's public research-centre directory
+    </div>
+  </header>
+
+  <div class="headline">
+    <div class="kicker">Breaking · changes every downstream section</div>
+    <h3>Queen's is building a $900M+ sovereign AI supercomputer in Kingston — with Bell Canada</h3>
+    <p>In January 2026, Queen's and Bell Canada signed an MOU to design, build, and operate a next-generation AI supercomputing facility in Kingston, backed by the federal Sovereign Compute Infrastructure Program (Budget 2024/2025, over $900M). Bell leads construction and the building's fibre/heat-recapture infrastructure; <strong>Queen's leads research, chip procurement, and system architecture</strong> — explicitly building on the Centre for Advanced Computing and housing what Queen's itself calls "Canada's largest cohort of researchers and students advancing extreme-scale systems." In March 2026, Simon Fraser University joined as a second site partner. This is not a hypothetical someday-facility — it is being built now, in QHPC's own city, largely run by the institution QHPC already partners with.</p>
+    <div class="stats">
+      <div class="stat"><b>$900M+</b><span>Federal program</span></div>
+      <div class="stat"><b>Kingston, ON</b><span>Facility location</span></div>
+      <div class="stat"><b>Bell + Queen's + SFU</b><span>Partners</span></div>
+      <div class="stat"><b>Announced Jan–Mar 2026</b><span>Timeline so far</span></div>
+    </div>
+    <p><strong>What this means for QHPC:</strong> the club's positioning shifts from "students who like a niche hobby" to "the only trained talent pipeline for a national infrastructure project happening in our own backyard." Every section on partnerships, sponsorship, and the compute-utility strategy below (§16, §17, §19, §38) now has a much bigger reason to say yes. See the expanded treatment in each.</p>
+  </div>
+
+  <nav class="toc">
+    <div class="toc-grp">
+      <h4>I · Situation</h4>
+      <a href="#s1"><span class="n">01</span>Competition corrections</a>
+      <a href="#s2"><span class="n">02</span>The funding shock</a>
+      <a href="#s3"><span class="n">03</span>Peer benchmark</a>
+    </div>
+    <div class="toc-grp">
+      <h4>II · Organisation</h4>
+      <a href="#s4"><span class="n">04</span>The full org chart</a>
+      <a href="#s5"><span class="n">05</span>Role directory</a>
+      <a href="#s6"><span class="n">06</span>Membership tracks</a>
+      <a href="#s7"><span class="n">07</span>Hiring &amp; onboarding</a>
+      <a href="#s8"><span class="n">08</span>Culture &amp; operating principles</a>
+    </div>
+    <div class="toc-grp">
+      <h4>III · Program</h4>
+      <a href="#s9"><span class="n">09</span>Competitions, real dates</a>
+      <a href="#s10"><span class="n">10</span>The Sprint Model</a>
+      <a href="#s11"><span class="n">11</span>Week-by-week calendar</a>
+      <a href="#s12"><span class="n">12</span>Events portfolio</a>
+    </div>
+    <div class="toc-grp">
+      <h4>IV · Projects &amp; partners</h4>
+      <a href="#s15"><span class="n">15</span>Project backlog</a>
+      <a href="#s16"><span class="n">16</span>Consulting strategy</a>
+      <a href="#s17"><span class="n">17</span>Partnership target list</a>
+      <a href="#s17b"><span class="n">17b</span>National peer network</a>
+      <a href="#s17c"><span class="n">17c</span>If compute is all you have</a>
+    </div>
+    <div class="toc-grp">
+      <h4>V · Business</h4>
+      <a href="#s18"><span class="n">18</span>Finance</a>
+      <a href="#s19"><span class="n">19</span>Sponsorship</a>
+      <a href="#s20"><span class="n">20</span>Brand &amp; comms</a>
+      <a href="#s20a"><span class="n">20a</span>The ask, executed</a>
+    </div>
+    <div class="toc-grp">
+      <h4>VI · Long game</h4>
+      <a href="#s21"><span class="n">21</span>Design-team status</a>
+      <a href="#s22"><span class="n">22</span>Hosting a conference</a>
+      <a href="#s22a"><span class="n">22a</span>Three-year roadmap</a>
+      <a href="#s22b"><span class="n">22b</span>Recruitment funnel</a>
+      <a href="#s23"><span class="n">23</span>Metrics</a>
+      <a href="#s24"><span class="n">24</span>Risk register</a>
+    </div>
+    <div class="toc-grp">
+      <h4>VII · Execution</h4>
+      <a href="#s25"><span class="n">25</span>First 30 days</a>
+      <a href="#s25b"><span class="n">25b</span>The document set</a>
+      <a href="#s26"><span class="n">26</span>Sources</a>
+    </div>
+    <div class="toc-grp">
+      <h4>VII-B · Technical playbooks</h4>
+      <a href="#s26d"><span class="n">26d</span>Competition drills</a>
+    </div>
+    <div class="toc-grp">
+      <h4>VIII · Governance &amp; risk</h4>
+      <a href="#s27"><span class="n">27</span>Board &amp; charter</a>
+      <a href="#s28"><span class="n">28</span>Standing committees</a>
+      <a href="#s29"><span class="n">29</span>Contracts &amp; IP</a>
+      <a href="#s31"><span class="n">31</span>Safety &amp; liability</a>
+      <a href="#s32"><span class="n">32</span>Scenario planning</a>
+    </div>
+    <div class="toc-grp">
+      <h4>IX · Talent, any faculty</h4>
+      <a href="#s33"><span class="n">33</span>Extended role directory</a>
+      <a href="#s34"><span class="n">34</span>The member journey</a>
+      <a href="#s35"><span class="n">35</span>Alumni &amp; Fellows</a>
+      <a href="#s36"><span class="n">36</span>Recognition system</a>
+    </div>
+    <div class="toc-grp">
+      <h4>X · Money &amp; infrastructure</h4>
+      <a href="#s37"><span class="n">37</span>Pro-forma budget</a>
+      <a href="#s39"><span class="n">39</span>Equipment &amp; facilities</a>
+      <a href="#s40"><span class="n">40</span>Sustainability &amp; access</a>
+    </div>
+    <div class="toc-grp">
+      <h4>XI · Brand engine</h4>
+      <a href="#s41"><span class="n">41</span>Brand guidelines</a>
+      <a href="#s42"><span class="n">42</span>Content calendar</a>
+      <a href="#s43"><span class="n">43</span>Cluster Chats media</a>
+    </div>
+    <div class="toc-grp">
+      <h4>XII · Cadence &amp; synthesis</h4>
+      <a href="#s44"><span class="n">44</span>Quarterly OKRs</a>
+      <a href="#s45"><span class="n">45</span>Competitions to investigate</a>
+      <a href="#s46"><span class="n">46</span>One-page synthesis</a>
+    </div>
+  </nav>
+
+  <!-- ================= PART I ================= -->
+  <div class="part"><span class="part-n">Part I</span><span class="part-t">Situation</span></div>
+
+  <section id="s1">
+    <div class="sec-head"><div class="kicker">01 · Read first</div><h2>Four competition facts that changed since the manual</h2></div>
+    <p class="col">The manual and the LinkedIn About section both name competitions that are closed or that QHPC cannot enter. Fix these first — the whole calendar hangs off them.</p>
+
+    <div class="flags">
+      <div class="flag">
+        <div class="flag-tag">Not eligible</div>
+        <div class="flag-body">
+          <div class="flag-title">Winter Classic is HBCU/HSI-only</div>
+          <p>Your LinkedIn About text lists it as a target. The organisers state they <em>exclusively</em> recruit from Historically Black Colleges and Universities and Hispanic-Serving Institutions. Queen's does not qualify. Remove it before recruitment season.</p>
+        </div>
+      </div>
+      <div class="flag">
+        <div class="flag-tag">Closed</div>
+        <div class="flag-body">
+          <div class="flag-title">SC26 shut on 15 May 2026 — confirmed nothing was submitted</div>
+          <p>Applications ran 2 March → 15 May 2026; acceptances went out 19 June. SC26 (16–18 Nov 2026) is gone, and the next SC window is SC27, roughly March–May 2027. That leaves <strong>exactly one competition entry available before March</strong> — the ISC window below.</p>
+        </div>
+      </div>
+      <div class="flag ok">
+        <div class="flag-tag">Open now</div>
+        <div class="flag-body">
+          <div class="flag-title">ISC is the live target — and it opens this week</div>
+          <p><strong>Verified from isc-hpc.com directly.</strong> The published cycle runs: submissions open <strong>1 August</strong>, close <strong>~10–14 November</strong>, teams announced <strong>~9 December</strong>, virtual round the following <strong>May</strong>, in-person final <strong>June</strong>. That is roughly <strong>13 months of lead time</strong> ahead of the competition. ISC runs a <strong>virtual track of 21 teams</strong> connecting remotely to two supercomputers, alongside a <strong>10-team onsite final</strong>. No vendor hardware, no travel, no sponsorship prerequisite.</p>
+          <p><strong>ISC 2027 dates are not published yet</strong> — the site still shows the prior cycle. The pattern is consistent enough to plan against (expect open ~1 Aug 2026, close ~mid-Nov 2026), but <strong>the page must be checked from 1 August</strong> rather than assumed. Note also that some countries feed ISC through a <em>national qualifier</em> rather than direct application — South Africa's CHPC runs a selection round whose winner goes to ISC 2027. Confirm Canada has no equivalent gating step.</p>
+        </div>
+      </div>
+      <div class="flag ok">
+        <div class="flag-tag">Renamed</div>
+        <div class="flag-body">
+          <div class="flag-title">IndySCC is now "SCC Connect"</div>
+          <p>Competes on <strong>provided cloud resources</strong> — no vendor partner, no cluster build, no conference attendance. Opt in via a checkbox on the main SCC application. Same March–May window as SC27.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout">
+      <p><strong>Competition strategy in one line:</strong> ISC 2027 virtual track this autumn, SC27 with the SCC Connect box ticked in spring. Both are no-travel, no-vendor-hardware — which matters more than ever given §02.</p>
+    </div>
+  </section>
+
+  <section id="s2">
+    <div class="sec-head"><div class="kicker">02 · Urgent</div><h2>Your only funding source was cut roughly in half</h2></div>
+    <p class="col">The manual states QHPC's operating budget is "entirely dependent on the Dean's Donation Fund." In the 2026 cycle that fund moved from twice-yearly to once-yearly and dropped from funding roughly 80% of requests to <strong>30–50%</strong>.</p>
+    <div class="scroller">
+      <table class="narrow">
+        <thead><tr><th>Design team</th><th class="num">Requested</th><th class="num">Received</th><th class="num">Share</th></tr></thead>
+        <tbody>
+          <tr><td>Queen's Aerospace</td><td class="num">$75,000</td><td class="num">$24,600</td><td class="num">33%</td></tr>
+          <tr><td>QSET</td><td class="num">$54,000</td><td class="num">$23,000</td><td class="num">43%</td></tr>
+          <tr><td>QRET</td><td class="num">$53,500</td><td class="num">$23,200</td><td class="num">43%</td></tr>
+          <tr><td>aQuatonomous</td><td class="num">$18,000</td><td class="num">$8,700</td><td class="num">48%</td></tr>
+          <tr><td>Qlean</td><td class="num">$10,000</td><td class="num">$4,300</td><td class="num">43%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="col">
+      <li><strong>Budget the Dean's Fund at roughly 40% of your ask.</strong> Nothing load-bearing should depend on the full amount.</li>
+      <li><strong>The application deadline is mid-November</strong> (2025–26 cycle: Monday 17 November, 8:00 a.m.), with a preparation workshop in early October. It requires an application package, budget template, academic advisor approval, and <strong>"a sponsorship package if available."</strong></li>
+    </ul>
+    <div class="callout alert">
+      <p><strong>Treat this as the year's defining constraint.</strong> The teams that survive the squeeze have a second and third income line built <em>before</em> they need it. QHPC currently has zero — see §19, and the consulting strategy in §16 is designed partly to fix this.</p>
+    </div>
+  </section>
+
+  <section id="s3">
+    <div class="sec-head"><div class="kicker">03 · Benchmark</div><h2>What the organisations you named actually do</h2></div>
+    <p class="col">Every one of them has three things: <strong>an artifact</strong>, <strong>subteams with named leads</strong>, and <strong>an external deadline</strong>. QHPC has the third only in aspiration.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Organisation</th><th class="num">Scale</th><th>Structure</th><th>Artifact</th><th>The mechanism worth copying</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>QMIND</strong></td>
+            <td class="num">30 → 200+</td>
+            <td>3 Managing Directors + 2 Supervisors, then 30+ teams of 4–6</td>
+            <td>200+ lifetime papers/projects; 52 GitHub repos; 30+ client engagements</td>
+            <td>One deliverable per small team, all converging on one conference date.</td>
+          </tr>
+          <tr>
+            <td><strong>CUCAI</strong></td>
+            <td class="num">340+ delegates, 19 schools</td>
+            <td>3 Co-Chairs · 4 Advisors · 8 Directors · Product Team</td>
+            <td>38-paper published proceedings; 70 projects showcased</td>
+            <td>A student org can own a national event — it started small.</td>
+          </tr>
+          <tr>
+            <td><strong>Queen's Hyperloop</strong><br><span style="color:var(--ink-3)">founded 2015</span></td>
+            <td class="num">100+<br><span style="color:var(--ink-3)">30%+ non-eng</span></td>
+            <td>4 divisions run by managers, directors, co-captains; R&amp;D branch spans <strong>5 faculties</strong> across 2 research groups and 4 projects</td>
+            <td>Three pod generations; <strong>top 19 worldwide at the 2019 SpaceX Hyperloop Pod Competition</strong>; tied for most awards at CHC 2023 and recognised for best leadership among North American teams; 5 named research publications</td>
+            <td>First-Year Rep + sampling period, commit by December. Publishes a full <strong>sponsorship ladder with dollar thresholds</strong> (§19) and runs the only dedicated Professional Development program among Queen's design teams.</td>
+          </tr>
+          <tr>
+            <td><strong>aQuatonomous</strong></td>
+            <td class="num">35 → 80+ in one year</td>
+            <td>6 subteams</td>
+            <td>Solar ASV for RoboBoat</td>
+            <td>Served as client for a first-year design course — recruitment via curriculum.</td>
+          </tr>
+          <tr>
+            <td><strong>Queen's Aerospace</strong></td>
+            <td class="num">50+</td>
+            <td>3 subteams</td>
+            <td>Planes, VTOLs, multirotors</td>
+            <td>Bronze/Silver/Gold tiers; three-word identity.</td>
+          </tr>
+          <tr>
+            <td><strong>Queen's Relectric</strong></td>
+            <td class="num">—</td>
+            <td>Subteams + Women on Design Teams portfolio</td>
+            <td>SuperKart, Jeep EV conversion</td>
+            <td>A Publications page as a public research asset.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>What QHPC already has that most of these needed years to build</h3>
+    <ul class="col">
+      <li>A working 5-node Raspberry Pi cluster — PXE/TFTP netboot, NFS scratch, passwordless SSH.</li>
+      <li>Production Frontenac access through the CAC, with a written access guide.</li>
+      <li>A complete curriculum already on disk — eight tutorial decks, five workshop scripts, a mock-SCC format.</li>
+      <li>A speaker pipeline that landed NVIDIA/LLNL (Ian Karlin) and Sandia (Brooke Henderson).</li>
+      <li>A faculty advisor (Ryan Grant) and graduate mentor (Curtis Shorts) who produce content for you.</li>
+      <li>A Next.js site already scaffolded, publicly on GitHub.</li>
+    </ul>
+    <div class="callout">
+      <p><strong>The honest read:</strong> the problem is not capability. It's that nothing is packaged, nothing is owned by anyone but three execs, and nothing has an external deadline.</p>
+    </div>
+  </section>
+
+  <!-- ================= PART II ================= -->
+  <div class="part"><span class="part-n">Part II</span><span class="part-t">Organisation</span><span class="part-d">— built to hire broadly, across faculties</span></div>
+
+  <section id="s4">
+    <div class="sec-head"><div class="kicker">04 · Structure</div><h2>The full org chart</h2></div>
+    <p class="col">Run this the way you'd design any growing organisation: a small executive layer with clear portfolios, a director layer under each exec who can be a first- or second-year hire, and a general membership organised into tracks. <span class="pill violet">Violet</span> marks seats aimed squarely at Commerce, Economics, or non-technical students — QHPC has real work for them, and naming it explicitly is what gets them to apply.</p>
+
+    <div class="org"><b>President</b>  (sets vision · chairs exec · external face to EngSoc/ECE/CAC)
+│
+├── <b>VP Technical</b>  (an evolution of "Technical Exec" — the technical P&amp;L owner)
+│     ├── Director, Cluster Operations       hardware · imaging · netboot · Slurm admin
+│     ├── Director, Applications &amp; Benchmarking   HPL · HPCG · profiling · tuning
+│     ├── <span class="new">Director, Research</span>            owns the Research Branch, §14
+│     └── Competition Captain(s)             A-Team + B-Team, mirrors the 2023–25 precedent
+│           ├── Systems Lead → System Support
+│           └── Applications Lead → Application Support ×2
+│
+├── <b>VP Operations &amp; Finance</b>  <span class="comm">(the Commerce-friendly COO/CFO seat)</span>
+│     ├── <span class="comm">Director, Finance &amp; Treasury</span>       budget · BoE · DDF application · actuals
+│     ├── <span class="comm new">Director, Sponsorship &amp; Partnerships</span>  ← nobody owns this today
+│     ├── <span class="comm new">Director, Consulting &amp; Industry Relations</span>  owns §16
+│     └── <span class="comm new">People Operations Coordinator</span>       hiring logistics, onboarding, HR liaison
+│
+├── <b>VP Communications &amp; Growth</b>  <span class="comm">(the Commerce/Media-friendly CMO seat)</span>
+│     ├── <span class="comm">Director, Marketing &amp; Brand</span>        social, posters, template system
+│     ├── <span class="comm new">Director, Content &amp; Publications</span>   newsletter, blog, technical writing
+│     ├── <span class="comm new">Events &amp; Community Coordinator</span>    workshops, socials, club fairs
+│     └── Web &amp; Design Lead                site, Figma/Canva asset library
+│
+└── <span class="new">VP Education &amp; Talent</span>  (owns the member pipeline end to end)
+      ├── Director, Curriculum              Foundations cohort, Sprint topics
+      ├── Director, Mentorship              senior/junior pairing, alumni network
+      └── <span class="comm new">DEI &amp; Community Officer</span>       QWID liaison, underrepresented-group outreach
+
+<span class="new">Advisory Board</span>: Faculty Advisor (Ryan Grant) · Graduate Mentor(s) (Curtis Shorts + others) ·
+              CAC Liaison (Brandon) · Informal Industry Advisors (Ian Karlin, Brooke Henderson)
+
+<span class="new">External Stakeholders</span>: Equipment Vendors · Corporate Sponsors · Cloud Credit Partners ·
+              Other Design Teams (as clients, §16) · Academic Departments (as clients/collaborators, §17)
+</div>
+
+    <p class="col">That's <strong>five exec seats, thirteen director/coordinator seats</strong>, plus the competition-team leadership and advisory board — twenty-odd named positions for a club that had three last year. You do not need to fill every seat in year one. Post the whole chart, fill the seats marked <span class="pill">new</span> first, and let the rest grow into it over two years — this is explicitly the multi-year structure, not a September-1 requirement.</p>
+
+    <div class="callout violet">
+      <p><strong>Why so many Commerce-shaped seats:</strong> A technical club that only advertises technical roles only ever recruits engineers and CS students. Finance, Sponsorship, Consulting, Marketing, Content, Events, and People Ops are all real, resume-worthy roles for Smith Commerce and Economics students — and they are exactly the roles QHPC is currently missing. Naming them this explicitly, and running them as a genuine business function rather than "the club needs someone to do posters," is what gets a Commerce student to apply instead of assuming the club isn't for them.</p>
+    </div>
+  </section>
+
+  <section id="s5">
+    <div class="sec-head"><div class="kicker">05 · Roles</div><h2>Role directory — what each seat actually does</h2></div>
+    <p class="col">Every seat below is postable on Breezy as its own listing. Where a seat is new this year, it says so.</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="role-meta">President</div>
+        <h5>Direction and external face</h5>
+        <ul><li>Vision, roadmap, weekly exec agenda</li><li>ECE Department, faculty advisor, EngSoc Council</li><li>Unblocks portfolios; doesn't run them</li><li>Owns the transition manual at year end</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">VP Technical</div>
+        <h5>Everything that runs on a machine</h5>
+        <ul><li>Curriculum accuracy and Sprint quality</li><li>Cluster infrastructure and credentials</li><li>Competition applications and training</li><li>GitHub org, docs, environment guides</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Director, Cluster Ops</div>
+        <h5>Keeper of the hardware</h5>
+        <ul><li>Pi cluster build, imaging, netboot</li><li>Frontenac account requests and CAC liaison</li><li>Networking, storage, uptime</li></ul>
+        <div class="fit">Fit: CompEng, ECE, Computing</div>
+      </div>
+      <div class="card">
+        <div class="role-meta">Director, Applications &amp; Benchmarking</div>
+        <h5>Makes the cluster do work</h5>
+        <ul><li>HPL/HPCG runs and tuning</li><li>Real-application ports and profiling</li><li>Owns the competition benchmark suite</li></ul>
+        <div class="fit">Fit: Computing, Physics, Math &amp; Eng</div>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Research <span class="pill">New</span></div>
+        <h5>Runs the Research Branch</h5>
+        <ul><li>Curates and assigns topics from §14</li><li>Pairs student teams with faculty/department partners</li><li>Owns write-up quality and submission deadlines</li></ul>
+        <div class="fit">Fit: any science/engineering discipline</div>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">VP Operations &amp; Finance <span class="pill violet">Commerce</span></div>
+        <h5>Money and EngSoc machinery</h5>
+        <ul><li>Budget, actuals, BoE forms</li><li>Owns the Dean's Donation Fund application</li><li>Sanctioning forms for off-campus activity</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Finance &amp; Treasury <span class="pill violet">Commerce</span></div>
+        <h5>Day-to-day books</h5>
+        <ul><li>Create and track the budget spreadsheet</li><li>Credit card runs, receipts to SharePoint</li><li>Reconcile actuals after every event</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Sponsorship &amp; Partnerships <span class="pill new">New</span> <span class="pill violet">Commerce</span></div>
+        <h5>The second and third income lines</h5>
+        <ul><li>Sponsorship package and tier sheet</li><li>In-kind hardware and cloud-credit asks</li><li>CRM of contacts, asks, outcomes</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Consulting &amp; Industry Relations <span class="pill new">New</span> <span class="pill violet">Commerce</span></div>
+        <h5>Runs the compute-as-a-service program</h5>
+        <ul><li>Owns §16's design-team and department client pipeline</li><li>Scopes engagements, tracks delivery</li><li>Turns engagements into case studies for the sponsorship deck</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">People Operations Coordinator <span class="pill new">New</span> <span class="pill violet">Commerce</span></div>
+        <h5>Hiring and onboarding, run properly</h5>
+        <ul><li>Breezy postings, interview panel scheduling</li><li>Onboarding checklist for every new member</li><li>HR liaison for EngSoc's Director of HR</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">VP Communications &amp; Growth <span class="pill violet">Commerce/Media</span></div>
+        <h5>Reach and the owned channel</h5>
+        <ul><li>Website, newsletter, social calendar</li><li>Template system for posters/announcements</li><li>EngSoc newsletter submissions</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Marketing &amp; Brand <span class="pill violet">Commerce/Media</span></div>
+        <h5>What people see</h5>
+        <ul><li>Social calendar and post design</li><li>Club-fair booth and banner</li><li>Sponsor logo placement compliance</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Director, Content &amp; Publications <span class="pill new">New</span> <span class="pill violet">Commerce/Media</span></div>
+        <h5>The publication engine</h5>
+        <ul><li>Newsletter, cadence and content pipeline</li><li>Edits pod/Sprint write-ups into posts</li><li>Coordinates CUCAI/SCC-facing writeups</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">Events &amp; Community Coordinator <span class="pill new">New</span></div>
+        <h5>Logistics for everything that happens in a room</h5>
+        <ul><li>Speaker series logistics and RSVPs</li><li>Socials, mock-SCC event-day run-of-show</li><li>Club-fair shift scheduling</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Web &amp; Design Lead</div>
+        <h5>Owns the site</h5>
+        <ul><li>Next.js site content and deploys</li><li>Figma/Canva template library</li><li>Domain and hosting</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta new">VP Education &amp; Talent <span class="pill new">New</span></div>
+        <h5>The pipeline, end to end</h5>
+        <ul><li>Foundations cohort and Sprint scheduling</li><li>Skill assessment at intake</li><li>Owns the December placement deadline, §06</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Director, Curriculum</div>
+        <h5>Keeps the material current</h5>
+        <ul><li>Maintains the eight Foundations decks</li><li>Recruits Sprint topic leads from senior members</li><li>Runs the mock-SCC format</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Director, Mentorship</div>
+        <h5>Senior/junior pairing</h5>
+        <ul><li>Assigns Sprint leads to junior teams</li><li>First-Year Representative program</li><li>Builds the alumni contact list</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta comm">DEI &amp; Community Officer <span class="pill new">New</span> <span class="pill violet">Commerce/any</span></div>
+        <h5>Makes the club actually welcoming</h5>
+        <ul><li>Queen's Women in Design liaison, §17</li><li>Outreach to underrepresented groups in HPC</li><li>Diversity narrative for the SCC application</li></ul>
+      </div>
+    </div>
+
+    <h3>RACI for the five processes that actually break a club</h3>
+    <p class="col">Every one of these has failed silently at some student org because "everyone thought someone else had it." Name the Accountable person for each before September.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Process</th><th>Responsible</th><th>Accountable</th><th>Consulted</th><th>Informed</th></tr></thead>
+        <tbody>
+          <tr><td>Dean's Donation Fund application</td><td>Director, Finance</td><td>VP Ops &amp; Finance</td><td>President, Sponsorship Director</td><td>Whole exec</td></tr>
+          <tr><td>Competition application (ISC/SCC)</td><td>VP Technical</td><td>President</td><td>Faculty advisor, Director of Research</td><td>Whole club</td></tr>
+          <tr><td>A new sponsorship ask</td><td>Director, Sponsorship</td><td>VP Ops &amp; Finance</td><td>President (if &gt;$500 or a name-brand logo)</td><td>Comms, for asset use</td></tr>
+          <tr><td>A new consulting engagement (§16)</td><td>Director, Consulting</td><td>VP Ops &amp; Finance</td><td>Student Counsel (§33), the client team's captain</td><td>Research Director, for topic overlap</td></tr>
+          <tr><td>Credential and access handover</td><td>People Ops Coordinator</td><td>President</td><td>Outgoing exec</td><td>VP Technical, for infra access</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Bus-factor backups</h3>
+    <p class="col">Every seat needs a named person who could run it for two weeks without notice. This table <em>is</em> the succession plan referenced in the risk register, §24 and §32.</p>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Primary seat</th><th>Backup</th></tr></thead>
+        <tbody>
+          <tr><td>President</td><td>Either VP, by exec vote at the first meeting of the year</td></tr>
+          <tr><td>VP Technical</td><td>Director, Applications &amp; Benchmarking</td></tr>
+          <tr><td>VP Ops &amp; Finance</td><td>Director, Finance &amp; Treasury</td></tr>
+          <tr><td>Director, Sponsorship</td><td>Director, Consulting &amp; Industry Relations</td></tr>
+          <tr><td>Director, Cluster Ops</td><td>A named senior Sprint lead from the systems side</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s6">
+    <div class="sec-head"><div class="kicker">06 · Members</div><h2>Three tracks instead of one room</h2></div>
+    <p class="col">Today every member gets the same Wednesday meeting, which serves neither the beginner nor the person ready to compete.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="role-meta">Track 1 · open to all</div>
+        <h5>Foundations cohort</h5>
+        <ul><li>No prerequisites, any faculty, any year</li><li>Eight weeks, the decks already in the repo</li><li>Ends with a certificate of completion</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Track 2 · Sprints</div>
+        <h5>4-week app/sys teams</h5>
+        <ul><li>The proven Sprint Model, §10 — not invented this year</li><li>Senior members lead, juniors choose app or sys side</li><li>Ends in a lessons-learned presentation</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Track 3 · selected</div>
+        <h5>Competition team</h5>
+        <ul><li>Six students plus alternates, per SCC rules</li><li>Drawn from Sprint performance, selected by January</li><li>Requires a named faculty or grad-student advisor</li></ul>
+      </div>
+    </div>
+    <h3>Borrow Hyperloop's December deadline</h3>
+    <p class="col">New members sample freely through the fall and <strong>commit to a Sprint track by early December</strong> — this also matches the grad-mentor plan's own Winter Week 1 milestone ("form S3 teams"). Add a <strong>First-Year Representative</strong> seat paired with mentorship, because first-years who join in September are still here for SC29.</p>
+    <h3>Recruit outside ECE</h3>
+    <p class="col">aQuatonomous went 0 → 80 in one year recruiting every discipline. Ask Irina Pavich for the ECE-wide email <em>and</em> approach the equivalent advisors in Physics, Math &amp; Stats, and Computing — HPC touches every one of them, per §14.</p>
+  </section>
+
+  <section id="s7">
+    <div class="sec-head"><div class="kicker">07 · Hiring</div><h2>Hiring and onboarding, end to end</h2></div>
+    <ul class="col">
+      <li><strong>Exec hiring</strong> runs through EngSoc's Breezy portal with the Director of Human Resources (<span class="mono">hr@engsoc.queensu.ca</span>). Interview panel of at least three required. Post against the full role directory in §05, not last year's three titles.</li>
+      <li><strong>The People Operations Coordinator owns this process</strong> so it isn't the President's fourth job.</li>
+      <li><strong>General member intake</strong> is a form, not a DM — one link at club fairs, feeding the newsletter and a skills question that routes people into Foundations, a Sprint, or straight to Research.</li>
+      <li><strong>Onboarding week one:</strong> Discord invite, repo/Drive access, Frontenac account request started (it takes time), Rocky Linux VM workshop.</li>
+      <li><strong>Contact Brandon at the CAC about the team's own server</strong> — this is in last year's grad-mentor plan and appears not to have been actioned. Get it spun up so returning members have access in week one; this may be separate from general Frontenac access.</li>
+      <li><strong>Credential handover</strong> is a named task: audit <span class="mono">Login_info_and_passwords</span> in April, confirm the incoming exec has GitHub org, email, and site/DNS access.</li>
+    </ul>
+
+    <h3>A proven five-stage process, lifted from Queen's Hyperloop</h3>
+    <p class="col">Hyperloop publishes its full recruitment process. It's fair, accommodating, and battle-tested on 100+ members a year — adopt it rather than improvising:</p>
+    <ol class="col">
+      <li><strong>Application form</strong> — applicants pick the branch and subteam(s) they want. Critically, Hyperloop states plainly: <em>"you do not need experience to apply"</em>, and resumes are collected <strong>only as tiebreakers and as interview material</strong>, not as a screen.</li>
+      <li><strong>Interviews</strong> — roughly 15 minutes, 5–6 questions, conducted by <strong>three or more executives</strong> connected to the role. Typically within a week of the deadline.</li>
+      <li><strong>Second-round interviews</strong> — only triggered when there are too many strong applicants to separate, avoiding arbitrary tiebreaks.</li>
+      <li><strong>Offers &amp; acceptances</strong> — candidates may be <em>deferred or referred to a different position</em> rather than simply rejected. On acceptance, an information form captures preferences, and the member immediately joins internal comms and the PD program.</li>
+      <li><strong>Onboarding</strong> — branch-specific training beyond the general onboarding, plus introduction to the alumni network and corporate partners.</li>
+    </ol>
+    <p class="col">Two details worth stealing verbatim: <strong>referring a strong applicant sideways instead of rejecting them</strong> (it keeps good people in the funnel), and <strong>giving new members access to the alumni network on day one</strong> rather than treating it as a senior-member perk.</p>
+
+    <div class="callout violet">
+      <p><strong>The recruiting number that settles the any-faculty debate:</strong> Hyperloop states that <strong>over 30% of its members come from non-engineering programs</strong>, with students from <em>every faculty at Queen's</em>. They run 100+ members and place them at Tesla, AMD, Cisco Meraki, Deloitte, RBC Capital Markets, EY, OPG, and Roland Berger. A technical design team at this university demonstrably recruits a third of its people from outside engineering — so QHPC's §33 bench isn't optimistic, it's below the local benchmark.</p>
+    </div>
+  </section>
+
+  <section id="s8">
+    <div class="sec-head"><div class="kicker">08 · Culture</div><h2>Operating principles — inherited, not invented</h2></div>
+    <p class="col">The 2023–25 team wrote down an explicit strategy and set of team-environment tenets in Obsidian canvases still sitting in the repo. They're good. Keep them rather than reinvent a code of conduct from scratch.</p>
+
+    <h3>The objective hierarchy</h3>
+    <p class="col">Top-level goal: <em>"Achieve the best outcomes for all team members — put every member in the best position to excel in HPC, measured by members getting hired or creating their own work."</em> That outcome is built on two pillars: <strong>Make Us Known</strong> (reputation → industry connections → sponsorship) and <strong>Excel in Cluster Competitions</strong> (which depends on <strong>Form the Best Team</strong>, <strong>Develop Technical Skills</strong>, and <strong>Develop Management Skills</strong>). All of it rests on four enablers: <strong>Have the Best Training</strong>, <strong>Communicate Professionally</strong>, <strong>Be Great Financial Stewards</strong>, and <strong>Maintain the Best Team Environment</strong>.</p>
+
+    <h3>The team environment tenets</h3>
+    <div class="values">
+      <div class="value"><strong>Truth over comfort.</strong><p>Trust people's word until they prove untrustworthy. Dishonesty is cause for removal.</p></div>
+      <div class="value"><strong>Respect in language and thought.</strong><p>No trash talk, no put-downs, no joking about failing to hit team goals — joke about other things.</p></div>
+      <div class="value"><strong>Strive for excellence without contempt.</strong><p>Push for the highest achievement, but harsh attitudes toward less-experienced members are grounds for removal, same as disdain for team achievements.</p></div>
+      <div class="value"><strong>Don't assume — ask, and state your assumptions.</strong><p>When you must work under an assumption to move forward, say so explicitly and keep testing it.</p></div>
+      <div class="value"><strong>Disagreements get resolved, not endured.</strong><p>Escalate to a tiebreaker or defer to whoever is closer to the problem, then commit — no relitigating after the fact.</p></div>
+      <div class="value"><strong>Ideas are provisional, not dogma.</strong><p>Everything here is "the best way we know right now." Bring a better idea and the team updates.</p></div>
+    </div>
+
+    <h3>How the team actually operates</h3>
+    <ul class="col">
+      <li><strong>Only meet to solve problems collaboratively</strong> — no status-update meetings, no "show and tell" that could be a message instead.</li>
+      <li><strong>Meeting agendas go out 2–4 days ahead</strong> so people arrive with real ideas, not off-the-cuff ones. Templates already exist in the repo.</li>
+      <li><strong>Prioritise by due date first, penalty-for-lateness as the tiebreaker.</strong></li>
+      <li><strong>Keep every task and file in one shared place</strong> — Queen's is a Microsoft shop, so MS Teams and Office apps are the path of least resistance, not a new tool stack.</li>
+      <li><strong>Optimise for both fast response time and high-bandwidth communication</strong> — match the channel to the message (quick Slack/Teams ping vs. a proper written doc).</li>
+    </ul>
+  </section>
+
+  <!-- ================= PART III ================= -->
+  <div class="part"><span class="part-n">Part III</span><span class="part-t">Program</span><span class="part-d">— built on the grad mentors' own Sprint Model</span></div>
+
+  <section id="s9">
+    <div class="sec-head"><div class="kicker">09 · Competitions</div><h2>The calendar, with real dates</h2></div>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Competition</th><th class="date">Application window</th><th>Format</th><th>Cost to enter</th><th>Verdict</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>ISC 2027 — virtual track</strong></td>
+            <td class="date">~1 Aug → ~14 Nov 2026<br><span style="color:var(--ink-3)">verify on isc-hpc.com</span></td>
+            <td>Remote access to two supercomputers; ~21 teams; virtual round ~May, judged interviews after</td>
+            <td>No hardware, no travel</td>
+            <td><span class="pill yes">Primary</span></td>
+          </tr>
+          <tr>
+            <td><strong>SC27 SCC Connect</strong></td>
+            <td class="date">~Mar → ~May 2027</td>
+            <td>Provided cloud resources; no vendor partner; no conference attendance</td>
+            <td>No hardware, no travel</td>
+            <td><span class="pill yes">Primary</span></td>
+          </tr>
+          <tr>
+            <td>SC27 SCC — main</td>
+            <td class="date">~Mar → ~May 2027</td>
+            <td>6 students + advisor + vendor partner; build and run a cluster live over 48h</td>
+            <td>Vendor hardware + travel for 7</td>
+            <td><span class="pill">Apply anyway</span></td>
+          </tr>
+          <tr>
+            <td>ISC 2027 — onsite final</td>
+            <td class="date">same as virtual</td>
+            <td>10 teams assemble clusters in Hamburg, June 2027</td>
+            <td>Hardware + international travel</td>
+            <td><span class="pill">Stretch</span></td>
+          </tr>
+          <tr>
+            <td>CUCAI Project Showcase</td>
+            <td class="date">Registration 15–25 Jan<br>confirmation by 30 Jan</td>
+            <td>Present to 340+ delegates in Toronto; proceedings published</td>
+            <td>Ticket + travel</td>
+            <td><span class="pill info">Adjacent</span></td>
+          </tr>
+          <tr>
+            <td>Winter Classic</td>
+            <td class="date">Jan → Apr</td>
+            <td>HPL, HPCG + real apps, mentor orgs, judged interview</td>
+            <td>—</td>
+            <td><span class="pill no">Not eligible</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Anatomy of the SCC application</h3>
+    <p class="col">Team description · diversity and recruitment context · hardware/software specification · institutional support · preparation plan · educational goals — plus a named advisor. Ask Ryan Grant or Curtis Shorts in September.</p>
+  </section>
+
+  <section id="s10">
+    <div class="sec-head"><div class="kicker">10 · Method</div><h2>The Sprint Model — inherited, still correct</h2></div>
+    <p class="col">This is the mechanism the 2025–26 grad mentors designed, explicitly to prepare "for the 2026–27 season" — this year. Don't replace it; run it properly.</p>
+    <ul class="col">
+      <li>A <strong>Sprint is a 4-week learning block</strong> ending in a lessons-learned presentation.</li>
+      <li>Senior members set the topic in the weeks prior and lead each team through it.</li>
+      <li>Members choose the <strong>application side</strong> (what it's used for, how it derives parallelism, build-system lessons, scaling graphs and analysis) or the <strong>systems side</strong> (concept overview, scripts/tests run, graphs and analysis) — and can switch or specialise sprint to sprint.</li>
+      <li>Teams learn from documentation, research papers, and textbooks, and are expected to document heavily for future sprints. <strong>If nothing runs, that's fine</strong> — the learning is the deliverable.</li>
+      <li>Four sprints a year: two in fall, two in winter, each feeding the next term's mock competition and, eventually, the real one.</li>
+    </ul>
+    <div class="callout">
+      <p><strong>Weekly meeting is two hours</strong>, not a quick check-in: 30 minutes of updates, 60 minutes of presentation, 30 minutes of work session and Q&amp;A. This is the mentors' own format — plan the Wednesday slot accordingly.</p>
+    </div>
+  </section>
+
+  <section id="s11">
+    <div class="sec-head"><div class="kicker">11 · Calendar</div><h2>Week-by-week — Fall and Winter</h2></div>
+    <p class="col">Adapted directly from the 2025–26 grad-mentor plan, extended with this year's real deadlines. Map week numbers onto the registrar's published term dates once confirmed; Queen's fall term runs ~12 teaching weeks plus a reading week, which is exactly this template's shape.</p>
+
+    <h3>Fall term</h3>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th class="num">Wk</th><th>Meeting topic</th><th>Background tasks / real deadlines</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Returning members welcome back; senior members choose app or sys lead</td><td>Exec recruiting new members; sort out comp application deadlines; <strong>contact Brandon at CAC re: team server, target week-1 access</strong></td></tr>
+          <tr><td class="num">2</td><td>Recruitment intro to the team</td><td>Senior members prep app/sys presentations; <strong>check isc-hpc.com — ISC 2027 window should be open</strong></td></tr>
+          <tr><td class="num">3</td><td>Intro to Linux and VM setup</td><td>Junior members set up VMs</td></tr>
+          <tr><td class="num">4</td><td>Intro to parallel computation (MPI)</td><td>Junior members run the MPI tutorial homework</td></tr>
+          <tr><td class="num">5</td><td>App/Systems presentations; form Sprint 1 teams</td><td>Senior members prepare Sprint 1 materials from §14's topic list</td></tr>
+          <tr><td class="num">6</td><td>Sprint 1 work session / Q&amp;A</td><td><strong>Begin drafting the ISC application</strong> — all six sections</td></tr>
+          <tr class="grp"><td colspan="3">Reading week — sprint continues, no formal meeting</td></tr>
+          <tr><td class="num">7</td><td>Sprint 1 work session / Q&amp;A</td><td>Senior members prepare Sprint 2 materials</td></tr>
+          <tr><td class="num">8</td><td>Sprint 1 presentations; form Sprint 2 teams</td><td>Circulate ISC draft to Ryan Grant / Curtis Shorts for review</td></tr>
+          <tr><td class="num">9</td><td>Sprint 2 work session / Q&amp;A</td><td>Sponsorship outreach round one goes out</td></tr>
+          <tr><td class="num">10</td><td>Sprint 2 work session / Q&amp;A</td><td>Attend the Dean's Donation Fund preparation workshop</td></tr>
+          <tr><td class="num">11</td><td>Sprint 2 work session / Q&amp;A</td><td><strong>Submit the Dean's Donation Fund application</strong> (mid-Nov, 8:00 a.m. deadline) and the <strong>ISC 2027 application</strong> (~14 Nov)</td></tr>
+          <tr><td class="num">12</td><td>Sprint 2 presentations</td><td>Guest speaker; post the term's write-ups; year-in-review</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Winter term</h3>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th class="num">Wk</th><th>Meeting topic</th><th>Background tasks / real deadlines</th></tr></thead>
+        <tbody>
+          <tr><td class="num">1</td><td>Welcome back; form Sprint 3 teams</td><td>Exec recruiting winter joiners; <strong>CUCAI registration opens 15 Jan</strong> — register as Student Club Partner</td></tr>
+          <tr><td class="num">2</td><td>Sprint 3 work session / Q&amp;A</td><td>Extra ramp-up sessions for new members; <strong>CUCAI registration closes 25 Jan, confirmation by 30 Jan</strong></td></tr>
+          <tr><td class="num">3</td><td>Sprint 3 work session / Q&amp;A</td><td>Extra ramp-up sessions for new members</td></tr>
+          <tr><td class="num">4</td><td>Sprint 3 presentations; form Sprint 4 teams</td><td>Select the competition team — six plus alternates</td></tr>
+          <tr><td class="num">5</td><td>Sprint 4 work session / Q&amp;A</td><td>Mock competition planning begins</td></tr>
+          <tr><td class="num">6</td><td>Sprint 4 work session / Q&amp;A</td><td>Mock competition planning; guest speaker</td></tr>
+          <tr class="grp"><td colspan="3">Reading week</td></tr>
+          <tr><td class="num">7</td><td>Sprint 4 presentations; form mock-comp teams</td><td><strong>SC27 SCC + SCC Connect applications open ~2 March</strong> — begin drafting</td></tr>
+          <tr><td class="num">8</td><td>Mock competition preparation / Q&amp;A</td><td>Send delegates to <strong>CUCAI, 7–8 March, Toronto</strong></td></tr>
+          <tr><td class="num">9</td><td>Mock competition preparation / Q&amp;A</td><td>Merch drop via Zeffy (pre-order only)</td></tr>
+          <tr><td class="num">10</td><td><strong>Mock competition</strong> — judged, with the interview component</td><td><strong>Submit SC27 SCC + SCC Connect applications (~May window opens)</strong></td></tr>
+          <tr><td class="num">11</td><td>Prep for the 2027–28 season</td><td>Open 2027–28 exec hiring on Breezy</td></tr>
+          <tr><td class="num">12</td><td>Prep for the 2027–28 season</td><td>Year-end social; update and commit the transition manual; credential-handover audit</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <p><strong>What sits outside the 24 teaching weeks:</strong> August is pre-term setup (banner, budget draft, website, ISC-window watch). May–June is the ISC virtual round and possible onsite final, and the SC27 application review cycle, both of which run into the summer regardless of the academic calendar.</p>
+    </div>
+  </section>
+
+  <section id="s12">
+    <div class="sec-head"><div class="kicker">12 · Events</div><h2>The event portfolio</h2></div>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Event type</th><th>Cadence</th><th>Owner</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>General meeting</td><td>Weekly, 2 hours, Wed, Dunning 10</td><td>President</td><td>30/60/30 split per §10</td></tr>
+          <tr><td>Foundations session</td><td>Weekly, 8 weeks/term</td><td>VP Education</td><td>Material already written</td></tr>
+          <tr><td>Sprint work session</td><td>4 per Sprint, ×4 Sprints/yr</td><td>Director, Curriculum</td><td>Core mechanism, §10</td></tr>
+          <tr><td>Guest speaker</td><td>2 per term</td><td>President</td><td>Highest-reach content historically</td></tr>
+          <tr><td>Mock SCC</td><td>Once, Winter Wk 10</td><td>VP Technical</td><td>Judged interview added to match the real thing</td></tr>
+          <tr><td>Club fairs</td><td>Sept + Winter re-fair</td><td>Events Coordinator</td><td>Banner ordered in August</td></tr>
+          <tr><td>Social</td><td>Termly</td><td>Events Coordinator</td><td>Keep the terminal Pictionary tradition</td></tr>
+          <tr><td>EngSoc Design Team Showcase</td><td>Annual</td><td>President</td><td>Bring the Pi cluster</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PART IV — NEW ================= -->
+  <div class="part"><span class="part-n">Part IV</span><span class="part-t">Projects &amp; partnerships</span><span class="part-d">— the new centrepiece</span></div>
+
+  <section id="s15">
+    <div class="sec-head"><div class="kicker">15 · Backlog</div><h2>Project ideas — things to actually build</h2></div>
+    <p class="col">Research topics produce write-ups; these produce artifacts members can point to, demo at club fairs, and put on a resume.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Project</th><th>What it is</th><th>Why it matters</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Pi Cluster v2</strong></td><td>Scale past 5 nodes; add a Jetson Nano/Orin for a real heterogeneous CPU+GPU cluster</td><td>The physical artifact every peer team has and QHPC's is already the best of the bunch</td></tr>
+          <tr><td><strong>Cluster health dashboard</strong></td><td>Grafana + Prometheus + custom exporters on both clusters</td><td>Makes the club's infrastructure legible to sponsors and new members alike</td></tr>
+          <tr><td><strong>QHPC Job Portal</strong></td><td>A lightweight web frontend for members to submit and monitor jobs</td><td>A genuine software project for members who'd rather build web tools than run benchmarks</td></tr>
+          <tr><td><strong>"HPC-in-a-box" teaching kit</strong></td><td>A portable rack version of the Pi cluster for outreach and demos</td><td>Turns club-fair and high-school outreach into a hands-on demo instead of a poster</td></tr>
+          <tr><td><strong>Automated benchmarking CI</strong></td><td>Every code change to the club's benchmark suite auto-runs and posts results</td><td>Teaches CI/CD, and keeps §14's benchmark numbers always current</td></tr>
+          <tr><td><strong>Slurm scheduling visualiser</strong></td><td>An interactive teaching tool showing jobs queue and schedule in real time</td><td>Doubles as a Foundations-cohort teaching aid and a CUCAI-eligible ML-scheduling project</td></tr>
+          <tr><td><strong>Volunteer-computing node</strong></td><td>Contribute club compute to a real project — Folding@home or Rosetta@home</td><td>Zero-effort, visible community contribution and a genuinely good PR story</td></tr>
+          <tr><td><strong>Open-source contribution sprint</strong></td><td>A structured Sprint where the team submits patches to real OSS HPC tools (Slurm, OpenMPI, Warewulf)</td><td>Members' names end up in real project histories — a strong resume line</td></tr>
+          <tr><td><strong>"Compute for Queen's" micro-grant</strong></td><td>Small compute allocations on the club cluster, awarded competitively to undergrad researchers campus-wide</td><td>A friendlier, faster front door than the CAC's own intake for students who just need a little compute — see §16</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Pi Cluster v2 — the technical spec, in enough detail to actually build</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Layer</th><th>Recommendation</th><th>Why</th></tr></thead>
+        <tbody>
+          <tr><td>Compute nodes</td><td>8–10× Raspberry Pi 5 (8GB), up from 5</td><td>Large enough to make network-topology and scaling research (§14, topics 04/10/11) actually show a trend, not just two data points</td></tr>
+          <tr><td>Heterogeneous node</td><td>1× NVIDIA Jetson Orin Nano</td><td>The first real GPU node — unlocks the CUDA/GPU-offload research lane (§14 no. 12) and the AI/ML systems section entirely (§14 Section III)</td></tr>
+          <tr><td>Provisioning</td><td>Warewulf or xCAT for network boot/imaging, building on the existing PXE/TFTP setup</td><td>Reproducible rebuilds — directly fixes the "hardware fails or walks" risk in §32</td></tr>
+          <tr><td>Scheduler</td><td>Slurm, matching Frontenac and every real HPC site</td><td>Members transfer skills directly to Frontenac and to SC/ISC scoring environments</td></tr>
+          <tr><td>Monitoring</td><td>Prometheus + Grafana + node-exporter</td><td>The cluster health dashboard project above, and a live demo asset for club fairs and sponsors</td></tr>
+          <tr><td>Container runtime</td><td>Apptainer (formerly Singularity)</td><td>The HPC-standard container tool — directly feeds research topic 06</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>The standing benchmark suite</h3>
+    <p class="col">One suite, run after every hardware or software change, feeding both competition prep and the Research Branch:</p>
+    <ul class="col">
+      <li><strong>HPL and HPCG</strong> — the two benchmarks every SCC scores on directly.</li>
+      <li><strong>HPL-MxP</strong> — the mixed-precision benchmark (low-precision LU factorisation with FP64 GMRES iterative refinement). Increasingly the one that separates serious teams, and effectively unrun at student level. Feeds topic 36.</li>
+      <li><strong>STREAM</strong> — memory bandwidth, cheap to run, useful baseline for topic 01.</li>
+      <li><strong>OSU Micro-Benchmarks</strong> — MPI latency and bandwidth, feeds topics 04 and 47.</li>
+      <li><strong>IOR and mdtest</strong> — parallel I/O throughput and metadata rates; feeds topic 43.</li>
+      <li><strong>One real application</strong> rotated termly from §14 Section II (LAMMPS, GROMACS, or OpenFOAM) — this is what separates a club that runs synthetic benchmarks from one that can credibly claim application experience on an SCC application.</li>
+    </ul>
+  </section>
+
+  <section id="s16">
+    <div class="sec-head"><div class="kicker">16 · Strategy</div><h2>QHPC as Queen's compute utility</h2></div>
+    <p class="col">This is the single highest-leverage idea in this document. Every other Queen's design team needs simulation or compute at some point — CFD, path-planning, battery modelling, trajectory simulation — and right now each one solves that problem alone, badly, or not at all. QHPC already has the cluster, the Frontenac access, and the HPC literacy none of them have. <strong>Position QHPC as the shared compute backend for the entire design-team ecosystem</strong>, the way QMIND positions itself as the AI backend for real companies.</p>
+
+    <div class="callout violet wide">
+      <p style="font-size:1.02rem"><strong>The finding that reframes this entire section.</strong> All 72 CUCAI papers from 2025 and 2026 were downloaded and text-extracted — <strong>272,586 words</strong>, the complete published output of Canada's largest undergraduate AI conference across two years. It was then searched for every trace of real research-computing infrastructure. The result:</p>
+      <div class="scroller" style="margin:0.6rem 0">
+        <table class="narrow" style="min-width:26rem">
+          <thead><tr><th>Term</th><th class="num">Mentions across all 72 papers</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Slurm</strong></td><td class="num"><strong>0</strong></td></tr>
+            <tr><td><strong>Compute Canada / Digital Research Alliance</strong></td><td class="num"><strong>0</strong></td></tr>
+            <tr><td>Google Colab</td><td class="num">4</td></tr>
+            <tr><td>Kaggle</td><td class="num">13</td></tr>
+            <tr><td>laptop</td><td class="num">5</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>Not one paper, in either year, used a scheduler or a national compute allocation.</strong> The strongest hardware reference in the entire corpus is a single team running an A100 through <em>Colab Pro</em>. Canada's best undergraduate AI researchers are training models on free-tier notebooks and personal laptops.</p>
+      <p>Meanwhile QHPC has sponsored access to <strong>Frontenac via CAC partnership</strong> (4,500+ cores, 88 GPUs, 25 A100s, 3.3 PB) — and members who know how to write a batch script. That is not a small advantage over the peer network. It is a capability <em>very few undergrad groups have this level of institutional HPC access.</em></p>
+      <p style="margin-top:0.3rem"><strong>So the consulting strategy should be bigger than Queen's design teams.</strong> QHPC's offer to the CUCAI network — QMIND, UTMIST, WAT.ai, Western AI, UVic AI, Western Cyber Society — is: <em>"Your compute ceiling is Colab. Ours isn't. Bring us the training run."</em> That is a national-scale differentiator available to QHPC in year one, and it is the strongest possible argument for both §16's client program and §22's conference ambitions.</p>
+    </div>
+
+    <h3>A · Design-team clients — the compute-as-a-service program</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Team</th><th>What they need compute for</th><th>QHPC's offer</th></tr></thead>
+        <tbody>
+          <tr><td>Queen's Hyperloop</td><td>Pod aerodynamics; tunnel structural simulation (Boring &amp; Tunnelling division)</td><td>CFD runs on Frontenac; a joint Sprint team owns the simulation</td></tr>
+          <tr><td>Queen's Aerospace (QADT)</td><td>Aerodynamics simulation; ML model training for their flight controller</td><td>GPU training runs; benchmarking their model's inference latency</td></tr>
+          <tr><td>Queen's Relectric</td><td>Battery thermal simulation; powertrain modelling</td><td>Parallel FEA/thermal simulation capacity</td></tr>
+          <tr><td>aQuatonomous</td><td>Path-planning/autonomy training; ASV hull hydrodynamics</td><td>Training compute; ties directly to Research topic 25</td></tr>
+          <tr><td>Queen's Rocket Engineering Team (QRET)</td><td>Trajectory simulation; propulsion CFD</td><td>Batch simulation runs across parameter sweeps</td></tr>
+          <tr><td>Queen's Racing / Formula-style teams</td><td>Vehicle dynamics simulation</td><td>Parameter-sweep compute capacity</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">The pitch to each captain is simple: <em>"Stop finding your own compute. We already have the cluster and the Slurm literacy — bring us the simulation, we'll run it and teach your members to run it themselves."</em> Every engagement becomes a joint Sprint, a shared write-up, cross-recruiting in both directions, and a natural joint-sponsorship conversation (a sponsor funding "shared design-team compute infrastructure" is a much bigger, easier pitch than funding one club's Pi cluster).</p>
+
+    <h3>B · The first-year course client program — copy aQuatonomous exactly</h3>
+    <p class="col">aQuatonomous served as the client for APSC 103, the first-year engineering design course — first-years get assigned aQuatonomous's real engineering problem as coursework, months before they'd ever apply to join. <strong>Do the same thing.</strong> Pitch QHPC as a client for an APSC 100/103 project: "design and image a small compute cluster," or "benchmark and explain a 5-node Pi cluster." It's a genuinely good sophomore-level systems problem, and it puts QHPC in front of every first-year engineer before recruitment season even starts.</p>
+
+    <h3>B2 · The national compute offer — to the whole CUCAI network</h3>
+    <p class="col">Following directly from the finding above. Six clubs across five universities publish annually into a conference where <em>nobody has a cluster</em>. The pitch to each is one sentence, and it is credible because it's true:</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Club</th><th>Their published work that was compute-bound</th><th>QHPC's offer</th></tr></thead>
+        <tbody>
+          <tr><td><strong>QMIND</strong></td><td>Superconductivity prediction, portfolio RL, diagnostic imaging</td><td>Frontenac GPU nodes for training runs; joint CUCAI submission</td></tr>
+          <tr><td><strong>UTMIST</strong></td><td>Multi-agent LLM automation; Unity evolutionary-behaviour platform</td><td>Batch parameter sweeps — embarrassingly parallel, ideal for Slurm</td></tr>
+          <tr><td><strong>WAT.ai</strong></td><td>40+ projects, 20+ publications, backed by the Waterloo AI Institute</td><td>Overflow capacity; the most sophisticated partner and the best co-author</td></tr>
+          <tr><td><strong>Western AI</strong></td><td>Projects portfolio explicitly targets CUCAI presentation</td><td>Training compute + a joint "how to actually use a cluster" workshop</td></tr>
+          <tr><td><strong>Western Cyber Society</strong></td><td>CNN medical imaging with transfer learning</td><td>GPU nodes; closest natural systems collaborator</td></tr>
+          <tr><td><strong>UVic AI</strong></td><td>Discord-first, reading-group scale</td><td>Cluster access + co-run an HPC reading group</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Each engagement produces a joint write-up, cross-recruiting, and a co-authored CUCAI submission — and it positions QHPC as infrastructure to a national community rather than one more club competing for attention within it.</p>
+
+    <h3>B3 · Four named people to contact, and what they said</h3>
+    <p class="col">Full-text analysis surfaced the specific researchers who described hitting a compute ceiling. These are warm technical leads, not cold outreach.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Contact</th><th>Their paper</th><th>What they wrote</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Maximilian Pochapski</strong><br><span style="color:var(--ink-3)">Waterloo</span></td><td>Spectral features for Neural-initialized-Newton Solvers in Cardiovascular CFD (2026)</td><td>CFD simulations "are hindered by their high computational cost" — the field collapses 3D Navier-Stokes to 1D/0D, "exchanging accuracy for running at a fraction of the computational cost." <strong>They are trading away physical accuracy to fit a compute budget.</strong></td></tr>
+          <tr><td><strong>Daniel Saragih</strong></td><td>Flow to Learn: Flow Matching on Neural Network Parameters (2025)</td><td>"<strong>Given our computational constraints, we</strong>…" — a team explicitly scoping down its own experiments. A lost result.</td></tr>
+          <tr><td><strong>David Szczecina</strong><br><span style="color:var(--ink-3)">QMIND · CUCAI Showcase Director</span></td><td>Nonlinear ML for Compositional Superconductivity Prediction (2026)</td><td>"First-principles prediction of Tc remains computationally challenging" — requires "simulating quantum mechanical behavior for each candidate." That's DFT: a textbook HPC workload.</td></tr>
+          <tr><td><strong>Pooria Roy</strong></td><td>TinyNav: TinyML for Autonomous Navigation on Microcontrollers (2026)</td><td>Optimising <em>away</em> from HPC — reducing "reliance on high-performance computational resources." <strong>An inversion worth pursuing:</strong> QHPC's Pi cluster is exactly the edge testbed this work needs.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <p><strong>The opening line for all four:</strong> <em>"We read the CUCAI proceedings. Nobody in them mentions a scheduler or a national allocation — the ceiling is Colab Pro. We have sponsored access to Frontenac: a 4,500+ core, 88-GPU cluster (25 A100s) with 3.3 PB access on the A100 partition, and people who write batch scripts. Bring us the run you couldn't finish."</em></p>
+    </div>
+
+    <h3>C · Sponsor-adjacent consulting</h3>
+    <ul class="col">
+      <li><strong>HPC onboarding workshops for sponsors' new hires</strong> — a differentiated sponsorship perk no other design team offers.</li>
+      <li><strong>Benchmarking-as-a-service for QMIND's inQUbate-incubated startups</strong> — a low-effort, high-goodwill favour that opens a QMIND collaboration.</li>
+    </ul>
+
+    <h3>D · The sovereign supercomputer — the single biggest positioning move available</h3>
+    <p class="col">Queen's is now building a $900M+ national supercomputing facility in Kingston with Bell Canada, explicitly framed around housing "Canada's largest cohort of researchers and students advancing extreme-scale systems." That claim needs a real student pipeline behind it to be true — and right now, QHPC is the only organisation on campus positioned to be that pipeline.</p>
+    <ul class="col">
+      <li><strong>Position QHPC explicitly as the undergraduate talent pipeline</strong> for the new facility. Every Foundations cohort graduate, every Sprint participant, every Research Branch contributor is a data point for "Queen's already trains extreme-scale-systems talent at the undergraduate level" — a claim the university's own PR now has reason to want to be true.</li>
+      <li><strong>Ask the CAC directly whether QHPC can be named a formal student stakeholder</strong> in the facility's planning — even an informal advisory or "voice of undergraduate researchers" seat is disproportionately valuable this early, before the structure solidifies.</li>
+      <li><strong>Approach Bell Canada as a sponsor with a specific, non-generic ask</strong> tied to this project — not "please support our club," but "you're already building supercomputing infrastructure in this city; help us train the students who'll eventually want to work in it." That is a fundamentally different, much stronger pitch than a cold sponsorship ask.</li>
+      <li><strong>Watch for workforce-development or internship language</strong> as the project matures through 2026–27 — MOUs like this routinely spawn co-op, internship, or training-program announcements within a year or two, and QHPC should be first in line when they do.</li>
+    </ul>
+
+    <div class="callout violet">
+      <p><strong>Why this is the CEO move, not just a nice-to-have:</strong> it turns QHPC from "a club that competes in cluster competitions" into "the infrastructure every other technical student organisation at Queen's quietly depends on." That's a stronger position for recruiting, for sponsorship, for the Dean's Donation Fund narrative, and — eventually — for design-team status (§21) than any amount of solo competition results.</p>
+    </div>
+  </section>
+
+  <section id="s17">
+    <div class="sec-head"><div class="kicker">17 · Targets</div><h2>Partnership target list — real Queen's entities</h2></div>
+    <p class="col">Verified, currently-existing units worth a first email this year. Where a specific staff contact isn't named here, that's deliberate — confirm the right person through the department's general office rather than guessing.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Category</th><th>Entity</th><th>Why it fits</th></tr></thead>
+        <tbody>
+          <tr><td>Compute</td><td><strong>Centre for Advanced Computing (CAC)</strong></td><td>Runs Frontenac (4,500+ cores, 88 GPUs incl. 25 A100s, 3.3 PB storage), already partnered. Contact: <span class="mono">cac.help@queensu.ca</span>. Deepen into a joint workshop series and student-ambassador program.</td></tr>
+          <tr><td>National infrastructure</td><td><strong>Bell Canada</strong></td><td>Signed a January 2026 MOU with Queen's to build a $900M+ sovereign AI supercomputer in Kingston. The single best new sponsor conversation available — see §16D.</td></tr>
+          <tr><td>National infrastructure</td><td><strong>Queen's Sovereign Supercomputer initiative</strong> (via the CAC)</td><td>The facility Queen's is leading research, chip procurement, and system architecture for. Ask about a formal student-pipeline or advisory role now, while the structure is still forming.</td></tr>
+          <tr><td>National compute</td><td><strong>Digital Research Alliance of Canada</strong></td><td>The CAC already won an Alliance grant (Queen's Data Champions). The Alliance's own training — bootcamps, webinars, one-on-ones on advanced research computing — is free to students via a sponsoring faculty member (Ryan Grant can sponsor access). Portal: <span class="mono">explora.alliancecan.ca</span>.</td></tr>
+          <tr><td>Innovation/funding</td><td><strong>Dunin-Deshpande Queen's Innovation Centre (DDQIC)</strong></td><td>Already a confirmed sponsor of CUCAI — a real, currently-active funding source for large student tech initiatives, not a hypothetical one. Apply directly for club funding this year.</td></tr>
+          <tr><td>Robotics/AI</td><td><strong>Ingenuity Labs Research Institute</strong> (Smith Engineering)</td><td>Robotics and AI compute needs; possible joint hackathon or project pool.</td></tr>
+          <tr><td>Energy</td><td><strong>Queen's Centre for Energy and Power Electronics Research (ePOWER)</strong></td><td>Energy-efficient computing crossover; research topic 02 pairs naturally.</td></tr>
+          <tr><td>Water/environment</td><td><strong>Beaty Water Research Centre</strong></td><td>Hydrological modelling compute; overlaps aQuatonomous's own ecological subteam.</td></tr>
+          <tr><td>Structural/geo</td><td><strong>GeoEngineering Centre</strong></td><td>Geotechnical and structural simulation compute; ties to research topic 24.</td></tr>
+          <tr><td>Nuclear materials</td><td><strong>Reactor Materials Testing Laboratory</strong> &amp; the <strong>Materials at Extremes and Nuclear (MAX-Nuclear) Research Institute</strong></td><td><strong>One of the strongest technical fits on campus.</strong> Runs multiscale modelling from DFT and ab initio MD through classical atomistic and mesoscale simulation — radiation damage, defect generation, hydride precipitation in zirconium alloys. Queen's also runs <strong>CHEMNUS</strong>, training researchers in scientific software engineering for nuclear systems. Research topic 48.</td></tr>
+          <tr><td>Mining / geomechanics</td><td><strong>Queen's Geomechanics and Geohazards Group</strong> &amp; the <strong>Robert M. Buchan Department of Mining Engineering</strong></td><td>Their Computational Geomechanics Laboratory runs FLAC3D, 3DEC, PFC, Irazu (FDEM) and Rocscience — <strong>on high-performance workstations, not a cluster.</strong> A textbook QHPC client. Research topic 49.</td></tr>
+          <tr><td>Physics</td><td><strong>Sudbury Neutrino Observatory Institute</strong> (Queen's is a founding partner)</td><td>Particle-astrophysics data processing; a strong "citizen HPC" outreach story.</td></tr>
+          <tr><td>Computing research</td><td><strong>Queen's Discrete-Event Systems Lab (QDES)</strong></td><td>Directly relevant to Research topic 03 (scheduling policy) — a natural co-supervisor.</td></tr>
+          <tr><td>Computing research</td><td><strong>Software Evolution &amp; Analytics Lab (SEAL)</strong></td><td>Software performance analytics — pairs with the automated-benchmarking CI project.</td></tr>
+          <tr><td>Computing research</td><td><strong>Biomotion Lab</strong></td><td>Motion-capture data processing — a visualisation/HCI collaboration lane.</td></tr>
+          <tr><td>Business</td><td><strong>Smith School of Business</strong> (incl. Master of Management Analytics)</td><td>Commerce-student research lane for topics 07, 26, 34; a source of Finance/Marketing/Consulting hires.</td></tr>
+          <tr><td>Health</td><td><strong>Kingston Health Sciences Centre</strong> (via the CAC's existing hospital collaboration)</td><td>Medical imaging and genomics compute — a stretch goal requiring CAC brokering, handle data sensitivity carefully.</td></tr>
+          <tr><td>Peer club</td><td><strong>QMIND</strong></td><td>Joint AI-infrastructure workshop; a joint CUCAI submission on topics 15–16; cross-recruiting.</td></tr>
+          <tr><td>Peer club</td><td><strong>Queen's Women in Design (QWID)</strong></td><td>Brand-new (launched this year) — support their technical programming with an HPC 101 session before every other team does.</td></tr>
+          <tr><td>Hackathon</td><td><strong>Any Queen's hackathon running that year</strong></td><td>Sponsor a "Best Use of HPC/Compute" track; offer cluster access or cloud credits to hackathon teams. Confirm current organiser before reaching out.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PART V ================= -->
+  <div class="part"><span class="part-n">Part V</span><span class="part-t">Business</span></div>
+
+  <section id="s17b">
+    <div class="sec-head"><div class="kicker">17b · Network</div><h2>The national peer-club network — your conference attendee list already exists</h2></div>
+    <p class="col">CUCAI lists its partner student clubs publicly. This is, in effect, a pre-assembled national network of undergraduate technical organisations that already travel to each other's events — and it is exactly the invite list for the regional and national rungs of the conference ladder in §22.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Club</th><th>School</th><th>Scale &amp; structure</th><th>What QHPC should take from them</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>WAT.ai</strong><br><span class="mono">watai.ca</span></td>
+            <td>Waterloo</td>
+            <td>Founded 2022. <strong>450+ program graduates, 40+ AI projects, 20+ publications, 10+ industry partners.</strong> Official undergraduate body of the Waterloo AI Institute and a member of the Sedra Student Design Centre.</td>
+            <td>The closest model to what QHPC should become: <em>formally affiliated with a research institute</em>. QHPC's equivalent is becoming the recognised undergraduate body of the CAC — see §16D.</td>
+          </tr>
+          <tr>
+            <td><strong>UTMIST</strong><br><span class="mono">utmist.gitlab.io</span></td>
+            <td>U of T</td>
+            <td><strong>58 tagged projects</strong> spanning 2017–2024, organised by academic year. Runs "MIST101" as a named education series. Has AMD and infrastructure among its project tags.</td>
+            <td>Tagging every project by year builds a visible institutional archive — the anti-reset mechanism §07 argues for, executed publicly.</td>
+          </tr>
+          <tr>
+            <td><strong>Western AI</strong><br><span class="mono">westernuai.ca</span></td>
+            <td>Western</td>
+            <td>Nine named portfolios: Presidents, Flagship, Communications, Projects, Design, Development, Internal, <strong>Finance</strong>, Education. Runs <strong>"Wavelength"</strong> (newsletter) and a <strong>Speaker Series podcast</strong>. Reaches 800+ individuals.</td>
+            <td>Independent confirmation of the §04 structure — including a dedicated Finance portfolio. Their "Flagship" portfolio (two large events per year) is a cleaner idea than QHPC's scattered event list.</td>
+          </tr>
+          <tr>
+            <td><strong>UVic AI</strong><br><span class="mono">uvicai.ca</span></td>
+            <td>Victoria</td>
+            <td>Smaller, Discord-first. Runs an <strong>AI Safety reading group</strong> and publishes member-made learning resources (lecture slides, Colab notebooks).</td>
+            <td>Proof a small club can matter nationally. A <strong>reading group</strong> is the cheapest possible recurring program — QHPC could run one on HPC papers with zero budget.</td>
+          </tr>
+          <tr>
+            <td><strong>Western Cyber Society</strong><br><span class="mono">westerncybersociety.ca</span></td>
+            <td>Western</td>
+            <td>Submitted to CUCAI 2025 (medical imaging / transfer learning paper).</td>
+            <td>Systems-and-security adjacent — the closest thing to a natural HPC collaborator in this network.</td>
+          </tr>
+          <tr>
+            <td><strong>QMIND</strong></td>
+            <td>Queen's</td>
+            <td>Covered throughout this plan.</td>
+            <td>Your on-campus partner for a joint CUCAI submission, §14 topics 15–16.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <p><strong>Why this matters more than it looks:</strong> §22's conference ladder assumed QHPC would have to build a national network from scratch over four years. It doesn't. Six clubs across five universities already convene annually, already travel, and already publish proceedings together. Attending CUCAI 2027 as a Student Club Partner puts QHPC inside that network in one step — and Research topic 35 ("survey of undergraduate HPC education across Canada") becomes trivially easy to execute, because the interview subjects are all in one room in Toronto in March.</p>
+    </div>
+  </section>
+
+  <section id="s17c">
+    <div class="sec-head"><div class="kicker">17c · Constraint strategy</div><h2>If compute is all you have</h2></div>
+    <p class="col">The most likely 2026–27 reality: Frontenac access secured and free, Dean's Fund cut to ~40% of ask, zero sponsors. That position is stronger than it looks — and it should drive every decision below.</p>
+
+    <div class="callout violet wide">
+      <p style="font-size:1.02rem"><strong>The asymmetry nobody has noticed.</strong> Most Canadian undergraduate tech clubs are <em>money-adequate and compute-poor</em> — the 72-paper CUCAI corpus shows their ceiling is the Colab free tier. QHPC is the inverse: <em>money-poor and compute-rich</em>, with sponsored access to Frontenac (4,500 cores, 88 GPUs, 3.3 PB) at no direct cost to the club. <strong>Do not try to become a normal design team with a hardware budget. Play the hand you actually hold.</strong></p>
+    </div>
+
+    <h3>The core principle: spend compute, not capital</h3>
+    <p class="col">Prefer work whose only expensive inputs are CPU-hours, GPU-hours, and student time — all of which QHPC already has for free. Apply this filter to every proposed project:</p>
+    <ul class="col">
+      <li>Needs new hardware purchased, a paid licence, travel, proprietary data, or physical fabrication → <strong>defer.</strong></li>
+      <li>Needs lots of compute, open software, and open data → <strong>do it now.</strong></li>
+    </ul>
+
+    <h3>The key move: reframe the Pi cluster</h3>
+    <p class="col">The instinct is to spend scarce money scaling the Pi cluster from 5 to 10 nodes. <strong>Resist that.</strong> Split the roles explicitly instead:</p>
+    <div class="scroller">
+      <table class="narrow">
+        <thead><tr><th>&nbsp;</th><th>Pi cluster</th><th>Frontenac</th></tr></thead>
+        <tbody>
+          <tr><td>Cost to expand</td><td>Real money you don't have</td><td><strong>$0</strong></td></tr>
+          <tr><td>Best use</td><td><strong>Teaching — and hardware students are allowed to break</strong></td><td><strong>Every result that goes in a paper</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Under this split the Pi cluster <strong>does not need to grow to be valuable.</strong> It's the teaching instrument, the club-fair demo, and the photo in the sponsorship deck. If in-kind hardware arrives, grow it; if not, the research programme is unaffected. That decoupling is what makes a zero-budget year survivable.</p>
+
+    <h3>The entire HPC stack is open source</h3>
+    <p class="col">Rocky Linux, Slurm, OpenMPI, OpenMP, Apptainer, Warewulf, Prometheus/Grafana, <strong>OpenFOAM, LAMMPS, GROMACS</strong>, HPL, HPCG, STREAM, OSU Micro-Benchmarks, PyTorch, ParaView — all free. Writing runs on Overleaf's free tier with the IEEE template, and <strong>CUCAI's own bound proceedings is LaTeX-generated with hyperref</strong>, so matching their toolchain costs nothing either. The one real exception is Ansys and SOLIDWORKS, which are commercial — and both already give in-kind licences to Queen's Hyperloop, so ask rather than buy.</p>
+
+    <h3>How the research catalogue re-scores under a zero budget</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Tier</th><th class="num">Count</th><th>Which</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Start immediately, literally $0</strong></td><td class="num">10</td><td>Topics 01, 03, 05, 06, 09, 10, 11, 12, 13, 35 — benchmarks, schedulers, containers, scaling studies, GPU offload, and the education survey</td></tr>
+          <tr><td><strong>Free, but needs a faculty/department partner</strong></td><td class="num">~9</td><td>Topics 19–27 — the partner supplies the domain question and data, QHPC supplies compute and parallelisation</td></tr>
+          <tr><td><strong>Blocked on money</strong></td><td class="num">3</td><td>Topic 02 (needs power-measurement gear — <strong>one in-kind ask to Keysight unblocks it</strong>), topics 04 and 18 (need more Pi nodes)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Ten topics immediately free, nine more free with a partner, three blocked — and one of those three unblocks with a single equipment ask. <strong>A zero-budget year costs QHPC almost nothing in research capacity.</strong></p>
+
+    <h3>What a $0 year actually costs</h3>
+    <p class="col">Foundations curriculum, four sprints, eight research topics, both competition entries, four published write-ups, the mock competition, weekly meetings, guest speakers, Discord and newsletter: <strong>all $0.</strong> The only unavoidable expense in the entire core programme is a domain name, roughly $15–20 a year.</p>
+    <div class="callout">
+      <p><strong>The sentence that should govern the year:</strong> QHPC's core mission — teaching HPC, doing research, entering international competition — is <strong>fully executable on a zero-dollar budget.</strong> Money buys speed, polish, and reach. It does not buy permission to start. Merch, banners, food, travel, and cluster expansion are growth accelerants, not prerequisites.</p>
+    </div>
+
+    <h3>And it makes the sponsorship pitch stronger, not weaker</h3>
+    <p class="col">Being capital-light means every dollar is visibly marginal rather than keeping the lights on: <em>"Our research runs on infrastructure we already have and software that's free. We're not asking you to fund our existence — we're asking you to remove three specific constraints we can't engineer around: measurement equipment for the energy study, GPU hardware for the teaching cluster, and cloud credits for the competition that runs on provided cloud resources."</em> Named, bounded asks against named, blocked work convert far better than a general appeal.</p>
+  </section>
+
+  <section id="s18">
+    <div class="sec-head"><div class="kicker">18 · Finance</div><h2>Running the money</h2></div>
+    <ul class="col">
+      <li>Account <strong>2722</strong> at the Bank of EngSoc. Finance training arrives at the club email at the end of summer.</li>
+      <li><strong>Preliminary budget early</strong>, using past budgets as reference. Any later change needs the Director of Finance to re-approve.</li>
+      <li><strong>Use the EngSoc credit card, not reimbursements</strong> — ask Jay Young in the EngSoc lounge.</li>
+      <li><strong>Anything reimbursable must be in the approved budget first.</strong> Keep every receipt, file it to SharePoint.</li>
+      <li><strong>Update the actuals column after every event.</strong></li>
+    </ul>
+    <h3>Income model</h3>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Stream</th><th>Status today</th><th>Move this year</th></tr></thead>
+        <tbody>
+          <tr><td>Dean's Donation Fund</td><td>Sole source</td><td>Apply by mid-November; budget at ~40% of ask</td></tr>
+          <tr><td>Merchandise via Zeffy</td><td>Planned, unproven</td><td>Pre-order only, one drop per term</td></tr>
+          <tr><td>In-kind hardware</td><td>None</td><td>Easiest first win — Pi units, switches, storage</td></tr>
+          <tr><td>Cloud/compute credits</td><td>None</td><td>De-risks the SCC Connect entry directly</td></tr>
+          <tr><td>Corporate cash</td><td>None</td><td>Publish tiers so there's something to say yes to</td></tr>
+          <tr><td>Consulting engagements (§16)</td><td>None</td><td>New — in-kind or small-cash from other design teams/departments</td></tr>
+          <tr><td>Departmental support</td><td>Informal</td><td>Formalise via the partnership list in §17</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s19">
+    <div class="sec-head"><div class="kicker">19 · Sponsorship</div><h2>Build the package before you need it</h2></div>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Tier</th><th>What a sponsor gets</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Gold</strong></td><td>Logo on cluster, banner, site header; a dedicated tech talk slot; first access to the resume book</td></tr>
+          <tr><td><strong>Silver</strong></td><td>Logo on site and banner; named in recaps; one social post</td></tr>
+          <tr><td><strong>Bronze</strong></td><td>Logo on site; named in the annual report</td></tr>
+          <tr><td><strong>In-kind</strong></td><td>Recognition mapped to the cash tier its value equals</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>The ask sequence</h3>
+    <ol class="col">
+      <li>Warm campus first — ECE, CAC, Smith Engineering, and now Bell Canada via the sovereign-supercomputer MOU, §16D.</li>
+      <li>Warm industry second — Ian Karlin (NVIDIA), Brooke Henderson (Sandia), three weeks after their talk, asking for something small and specific.</li>
+      <li>Kingston/Ontario hardware vendors third — in-kind, specific asks convert better than generic ones.</li>
+      <li>Cold corporate last, only with a real package behind it.</li>
+    </ol>
+
+    <h3>What a Queen's design team's sponsorship ladder actually looks like — with real numbers</h3>
+    <p class="col">Queen's Hyperloop publishes its full tier structure with dollar thresholds. This is the single most useful sponsorship benchmark available, because it's a peer team on the same campus, under the same EngSoc rules, asking the same donors.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Tier</th><th class="num">Threshold</th><th>Who's actually in it</th></tr></thead>
+        <tbody>
+          <tr><td><strong>MACH IV</strong></td><td class="num">$8,000+</td><td>Smith Engineering; <strong>Queen's Sci '62</strong></td></tr>
+          <tr><td><strong>MACH III</strong></td><td class="num">$5,000+</td><td><strong>Queen's Sci '44</strong>; MG Chemicals</td></tr>
+          <tr><td><strong>MACH II</strong></td><td class="num">$3,000+</td><td>Stantec; Park Lawn Corporation</td></tr>
+          <tr><td><strong>MACH I</strong></td><td class="num">$1,000+</td><td>McElhanney</td></tr>
+          <tr><td><strong>Software &amp; equipment</strong></td><td class="num">In-kind</td><td>Altium, Keysight Technologies, Ansys, SOLIDWORKS, OpenProject, TOPDON, DDQIC, DigiKey, Mouser Electronics</td></tr>
+          <tr><td><strong>Food &amp; hospitality</strong></td><td class="num">In-kind</td><td>Insomnia Cookies, Chatime, Tahini's, Subway, A&amp;W</td></tr>
+          <tr><td><strong>Past sponsors</strong></td><td class="num">—</td><td>SNC-Lavalin, WSP, Magna International, PwC, L3Harris, Shell, WC Branham, AMS</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Three lessons QHPC should copy immediately:</p>
+    <ul class="col">
+      <li><strong>Name the tiers after something thematic, not Gold/Silver/Bronze.</strong> "MACH IV / III / II / I" is memorable, on-brand, and costs nothing. QHPC's equivalent writes itself — <span class="mono">PETAFLOP / TERAFLOP / GIGAFLOP / MEGAFLOP</span>, or node counts, or <span class="mono">EXASCALE</span> at the top.</li>
+      <li><strong>Queen's Sci '62 and Sci '44 are alumni class gifts.</strong> Graduating-class funds are a real, recurring, campus-internal funding source sitting at the <em>top two tiers</em> of Hyperloop's ladder — bigger than most corporate sponsors. Almost nobody thinks to ask. Route this through Queen's alumni relations and the DEI/Alumni committee, §28.</li>
+      <li><strong>Food sponsors are free and trivially winnable.</strong> Insomnia Cookies, Chatime, Tahini's, Subway, and A&amp;W all sponsor a Queen's design team in-kind. That covers the entire socials line in the §37 budget for the cost of five emails.</li>
+    </ul>
+
+    <h3>A researched target list — not a generic corporate wishlist</h3>
+    <p class="col">Every name below has a specific, real reason it fits QHPC, pulled from this year's actual research — not a copy-pasted list of big logos.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Target</th><th>The real hook</th><th>What to ask for</th></tr></thead>
+        <tbody>
+          <tr><td><strong>AMD — the El Capitan angle</strong></td><td>El Capitan, the world's #1 supercomputer and the machine Ian Karlin's own LLNL benchmarking work covered, runs on AMD Instinct MI300A. Unusually direct warm intro via Karlin, on top of the formal University Program route above.</td><td>A guest technical talk on MI300A architecture; hardware for the Pi Cluster v2 GPU node</td></tr>
+          <tr><td><strong>NVIDIA</strong></td><td>Already warm via Karlin, and a second route via Jonathan Dursi. <strong>Critical mechanic:</strong> the Academic Grant Program <em>cannot be applied to by students.</em> A full-time faculty member at a PhD-granting institution must be Principal Investigator and submit on the team's behalf. Reviewed quarterly.</td><td>Ask <strong>Ryan Grant to submit as PI.</strong> Proposals are stronger if they use NVIDIA pretrained models or software extensively. Portal: NVIDIA Academic Grants.</td></tr>
+          <tr><td><strong>AMD University Program</strong></td><td><strong>The most concrete, lowest-friction route on this list — and it was previously mis-scoped.</strong> AMD runs a formal university program with a published enrolment path and named contact addresses. Separately, AMD's <em>AI &amp; HPC Cluster</em> gives enrolled academics free remote access to AMD Instinct hardware. AMD also directly sponsored the two fastest Linpack scores at SC22's Student Cluster Competition — this is a vendor with demonstrated SCC intent.</td><td>Enrol at the University Program using a <span class="mono">@queensu.ca</span> address. Contact <span class="mono">aup@amd.com</span> for hardware or cluster access; <span class="mono">AIER@amd.com</span> for Instinct academic pricing under the AIER 2.0 initiative.</td></tr>
+          <tr><td><strong>Bell Canada</strong></td><td>See §16D and §17 — the strongest, most timely, most specific pitch on this entire list.</td><td>Sponsorship framed around student pipeline development for the Kingston facility</td></tr>
+          <tr><td><strong>Dell, HPE, Lenovo, Supermicro</strong></td><td>The classic hardware-vendor sponsors of Student Cluster Competition teams internationally (e.g. Dell/NVIDIA/Intel sponsored Texas A&amp;M's SCC entry). Realistically a multi-year relationship — start the conversation now for eventual use at SC28's main vendor-partnered track, §09.</td><td>An introductory call now, a hardware-loan commitment for a future onsite SCC entry</td></tr>
+          <tr><td><strong>AWS, Microsoft Azure, Google Cloud</strong></td><td>QMIND's own inQUbate incubator already partnered with AWS Activate — the door into this ecosystem is already open via a QMIND introduction.</td><td>Academic cloud credits, §38 — directly de-risks the SCC Connect entry</td></tr>
+          <tr><td><strong>Protocase</strong></td><td>Kingston-based, already a Queen's Relectric sponsor — proven to fund Queen's design teams specifically.</td><td>In-kind enclosure/rack hardware for Pi Cluster v2</td></tr>
+          <tr><td><strong>General Dynamics Mission Systems–Canada</strong></td><td>One of Kingston's largest employers, doing C4ISR and defence-relevant computing work; Kingston's own economic development office names AI, cybersecurity, and advanced computing as strategic local sectors.</td><td>A guest talk on defence-relevant HPC; longer-term co-op pipeline conversation</td></tr>
+          <tr><td><strong>Deloitte</strong></td><td>QMIND's own Diamond-tier sponsor and already funding a Queen's student org at scale.</td><td>A joint QMIND-QHPC sponsorship conversation — warmer than approaching Deloitte cold</td></tr>
+          <tr><td><strong>Cohere, Accenture, Rootly, SPUR Innovation Center</strong></td><td>All four sponsored CUCAI 2025 — proven willing to fund Canadian undergraduate technical conferences. Rootly's own customer list includes NVIDIA and Figma.</td><td>Approach as CUCAI co-sponsors once QHPC is a Student Club Partner; warm intro via the CUCAI chairs</td></tr>
+          <tr><td><strong>Ansys, Altium, Keysight, SOLIDWORKS, DigiKey, Mouser</strong></td><td>All currently give in-kind software or equipment to Queen's Hyperloop — established, campus-proven in-kind donors who already say yes to Queen's teams.</td><td>Software licences and components; the lowest-friction asks on this entire list</td></tr>
+          <tr><td><strong>Queen's graduating class funds</strong> (e.g. Sci '62, Sci '44)</td><td>Alumni class gifts occupy Hyperloop's <em>top two</em> sponsorship tiers — larger than most corporate sponsors, and almost nobody asks.</td><td>An annual class-gift ask, routed through Queen's alumni relations</td></tr>
+          <tr><td><strong>Insomnia Cookies, Chatime, Tahini's, Subway, A&amp;W</strong></td><td>All five already sponsor a Queen's design team in-kind with food.</td><td>Event catering — covers the entire socials budget line for the cost of five emails</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s20">
+    <div class="sec-head"><div class="kicker">20 · Brand</div><h2>Own a channel — with a live peer benchmark</h2></div>
+    <ul class="col">
+      <li><strong>Website first</strong> — the scaffold exists; add content, buy the domain.</li>
+      <li><strong>Set the domain to auto-renew, and put the renewal date in the transition manual.</strong> This is not boilerplate — see the warning immediately below.</li>
+      <li><strong>Newsletter is the real funnel</strong> — aQuatonomous and QMIND both run one.</li>
+      <li><strong>A template set beats better tools</strong> — one layout each for speaker announcements, recaps, and recruitment.</li>
+    </ul>
+
+    <div class="callout alert">
+      <p><strong>A live cautionary tale, found during this research.</strong> <span class="mono">aquatonomous.ca</span> — the domain cited earlier in this plan and still linked from EngSoc materials — <strong>no longer belongs to the design team.</strong> Its subpages now serve unrelated Japanese e-commerce content, indicating the domain lapsed and was re-registered by someone else. The team has moved to <span class="mono">aquatonomous.vercel.app</span>. Their own June 2025 LinkedIn post announcing a "major update to aquatonomous.ca" now points at a dead brand asset.</p>
+      <p>A design team lost its entire public web presence, all its inbound links, and its SEO because a domain renewal fell through a leadership handover. <strong>This is the single cheapest catastrophic failure to prevent:</strong> register QHPC's domain for multiple years, enable auto-renew, put the billing on an account that survives graduation (the club email, not a personal card), and record the registrar, expiry date, and login in the credentials repo audited every April, §07.</p>
+    </div>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Org</th><th class="num">Followers</th><th>What worked, pulled from their live LinkedIn page</th></tr></thead>
+        <tbody>
+          <tr><td>QMIND</td><td class="num">2,115</td><td>A Globe and Mail feature reshared with one member's story (Design Team → Deloitte internship) as the hook.</td></tr>
+          <tr><td>Queen's Relectric</td><td class="num">401</td><td>A Design Bay tour for visiting high schoolers, framed as a thank-you to EngSoc. Also just reposted Queen's Women in Design — a live partnership opening.</td></tr>
+          <tr><td>Smith Hyperloop</td><td class="num">964</td><td>Highest-engagement post was a member's personal post, reposted by the team — distribution runs through people.</td></tr>
+          <tr><td>QADT</td><td class="num">327</td><td>Zero organic LinkedIn posts — all their energy goes to Instagram instead. Don't try to be equally active everywhere.</td></tr>
+          <tr><td>aQuatonomous</td><td class="num">286</td><td>Served as the client for APSC 103 — recruitment disguised as first-year curriculum, the model copied in §16.</td></tr>
+          <tr><td>CUCAI</td><td class="num">1,661</td><td>Ticket posts use real urgency and name headline speakers directly rather than making people click through.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s20a">
+    <div class="sec-head"><div class="kicker">20a · Outreach</div><h2>The sponsorship ask, executed</h2></div>
+    <p class="col">Tiers and target lists are inputs. This is the actual operating procedure — sequence, timing, scripts, and what to say when they push back.</p>
+
+    <h3>The ask calendar</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th class="date">When</th><th>Who</th><th>Ask</th><th>Why then</th></tr></thead>
+        <tbody>
+          <tr><td class="date">Aug</td><td>ECE Department, CAC</td><td>Written support letter; team server</td><td>Needed for the ISC application in November</td></tr>
+          <tr><td class="date">Early Sept</td><td>Campus-proven in-kind donors (Ansys, Altium, Keysight, SOLIDWORKS, DigiKey, Mouser)</td><td>Software licences and equipment</td><td>Academic-year licences reset in September; they already say yes to Queen's teams</td></tr>
+          <tr><td class="date">Mid Sept</td><td>Food sponsors (Insomnia, Chatime, Tahini's, Subway, A&amp;W)</td><td>Event catering</td><td>Trivial to secure; covers the socials line immediately</td></tr>
+          <tr><td class="date">Late Sept</td><td>AWS / Azure / Google Cloud</td><td>Academic cloud credits</td><td>Applications take weeks; needed before the SC27 SCC Connect entry</td></tr>
+          <tr><td class="date">Oct</td><td>Corporate tier-B (NVIDIA, AMD, Bell)</td><td>Cash or hardware</td><td>Package must exist <em>before</em> the DDF application, which asks for it</td></tr>
+          <tr><td class="date">Early Nov</td><td>Dean's Donation Fund</td><td>Annual application</td><td>Mid-November deadline; attach the sponsorship package</td></tr>
+          <tr><td class="date">Nov</td><td>Alumni class funds via Queen's alumni relations</td><td>Class gift</td><td>Long lead time; Sci '62 and Sci '44 precedent at Hyperloop's top tiers</td></tr>
+          <tr><td class="date">Jan–Feb</td><td>Speakers, three weeks post-talk</td><td>Something small and specific</td><td>Never ask at the event itself</td></tr>
+          <tr><td class="date">Mar</td><td>CUCAI co-sponsors (Cohere, Accenture, Rootly, SPUR)</td><td>Introduction via CUCAI chairs</td><td>You'll be in the room as a Student Club Partner</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>The three-touch sequence — never more</h3>
+    <ol class="col">
+      <li><strong>Touch 1 — the specific ask.</strong> Name the exact item, the exact use, and the Queen's precedent. Offer a tier. Under 200 words.</li>
+      <li><strong>Touch 2 — day 10.</strong> Two sentences. Add one new piece of information (a result, a photo, a competition acceptance), not just "following up."</li>
+      <li><strong>Touch 3 — day 21.</strong> "Closing the loop — is this something you'd revisit next cycle?" This converts a no into a <em>later</em>, and gets you a date.</li>
+    </ol>
+    <p class="col">Then stop, and log it. <strong>The single most valuable artifact you leave the 2027–28 exec is a record of who said no and why.</strong></p>
+
+    <h3>Objection handling</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>What they say</th><th>What it means</th><th>Response</th></tr></thead>
+        <tbody>
+          <tr><td>"We already sponsor a Queen's team."</td><td>Budget is allocated, not exhausted</td><td>"Understood — we're not asking to replace that. We're asking for in-kind [item], which typically comes from a different budget line. And we're the only Queen's team doing HPC, so there's no overlap in what you'd be supporting."</td></tr>
+          <tr><td>"Send us a package."</td><td>Polite deferral, or genuine interest — you can't tell yet</td><td>Send the one-pager <em>same day</em>, with a one-line note naming the specific ask again. Then treat day 10 as touch 2.</td></tr>
+          <tr><td>"We don't sponsor student groups."</td><td>Usually true for cash, often false for in-kind</td><td>"That's fair. Would an equipment loan or software licence sit differently? We'd take a one-year academic licence over a cheque."</td></tr>
+          <tr><td>"What's the ROI?"</td><td>They need to justify it internally</td><td>Recruiting reach into a scarce skill set, a technical talk slot, and logo placement on a physical cluster. Offer the resume book explicitly — that's the concrete one.</td></tr>
+          <tr><td>"Come back next year."</td><td>Real, if you get a date</td><td>"Happy to. When does your cycle open?" Log the date. Follow up <em>then</em>, referencing the prior conversation.</td></tr>
+          <tr><td>Silence</td><td>Wrong person, or wrong time</td><td>After touch 3, stop. Try a different contact at the same organisation next cycle, not the same one again.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Sponsor fulfilment — the part clubs forget</h3>
+    <p class="col">Securing a sponsor is half the work; keeping them is the half that determines whether next year's exec inherits a relationship or starts cold.</p>
+    <ul class="col">
+      <li><strong>Within 48 hours:</strong> thank-you email, logo placement confirmed, named contact for the year.</li>
+      <li><strong>Mid-year:</strong> a short update with a photo and one concrete result. Unprompted. This is what makes renewal easy.</li>
+      <li><strong>Year-end:</strong> a one-page report — what their contribution enabled, in specifics. "Your licence supported three research projects and two publications" beats "thanks for your support."</li>
+      <li><strong>Always:</strong> Smith Engineering acknowledgement on materials is a standing Dean's Fund condition. Bake it into the poster template rather than remembering each time.</li>
+    </ul>
+  </section>
+
+  <!-- ================= PART VI ================= -->
+  <div class="part"><span class="part-n">Part VI</span><span class="part-t">The long game</span></div>
+
+  <section id="s21">
+    <div class="sec-head"><div class="kicker">21 · Status</div><h2>Club, or design team?</h2></div>
+    <p class="col">The Dean's Donation Fund treats clubs and design teams differently and requires academic advisor approval specifically for design teams. QHPC's actual work — a cluster, an international competition, a faculty advisor — is design-team work. Have this conversation with the Director of Clubs and Conferences this year; the compute-utility positioning in §16 makes the case for you.</p>
+  </section>
+
+  <section id="s22">
+    <div class="sec-head"><div class="kicker">22 · Ambition</div><h2>What it would take to run your own CUCAI</h2></div>
+    <div class="ladder">
+      <div class="rung"><div class="rung-yr">2026–27</div><div class="rung-b"><strong>Attend and present</strong><p>Become a CUCAI Student Club Partner. Send a Sprint team to the Project Showcase.</p></div></div>
+      <div class="rung"><div class="rung-yr">2027–28</div><div class="rung-b"><strong>Host a single-day event at Queen's</strong><p>An HPC workshop day co-branded with the CAC and Queen's Women in Design — one room, one day, ~50 people.</p></div></div>
+      <div class="rung"><div class="rung-yr">2028–29</div><div class="rung-b"><strong>Regional, multi-school</strong><p>Invite HPC/systems clubs from Toronto, Waterloo, Ottawa, McMaster. Two days, published proceedings.</p></div></div>
+      <div class="rung"><div class="rung-yr">2029+</div><div class="rung-b"><strong>National</strong><p>Only if the org underneath it can carry it — 100+ members, a director layer, an advisor bench, returning sponsors.</p></div></div>
+    </div>
+  </section>
+
+  <section id="s22a">
+    <div class="sec-head"><div class="kicker">22a · Horizon</div><h2>The three-year roadmap</h2></div>
+    <p class="col">This plan covers one year. But several of its highest-value moves — a vendor partnership, design-team status, a hosted event — only pay off across multiple cycles. Here is what each year should be <em>for</em>, so that no single exec team feels obliged to do everything.</p>
+
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>&nbsp;</th><th>2026–27 · Foundation</th><th>2027–28 · Consolidation</th><th>2028–29 · Leadership</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Theme</strong></td><td>Get structured, get entered, get published</td><td>Compete seriously, fund properly</td><td>Convene the field</td></tr>
+          <tr><td><strong>Members</strong></td><td>40+ active, 12+ exec seats filled</td><td>60+, all 20 seats filled</td><td>100+, first-year rep pipeline mature</td></tr>
+          <tr><td><strong>Competition</strong></td><td>ISC 2027 virtual + SC27 SCC Connect submitted</td><td>Compete in at least one; apply to SC28 main track <strong>with a vendor partner</strong></td><td>Onsite competition; target a placing</td></tr>
+          <tr><td><strong>Research</strong></td><td>8 topics assigned, 2 publications</td><td>12 topics, 4 publications, first CUCAI showcase entry</td><td>Proceedings-quality output; co-authored work with 2+ peer clubs</td></tr>
+          <tr><td><strong>Money</strong></td><td>DDF + 2 in-kind lines</td><td>DDF + 3–5 sponsors incl. one cash tier</td><td>Vendor partnership; alumni class gift; multi-year sponsors</td></tr>
+          <tr><td><strong>Consulting</strong></td><td>1 pilot engagement</td><td>3–4 engagements incl. one department</td><td>Standing compute service; the CUCAI network uses QHPC</td></tr>
+          <tr><td><strong>Status</strong></td><td>Open the design-team conversation</td><td>Design-team status secured</td><td>Recognised undergraduate body of the CAC</td></tr>
+          <tr><td><strong>Events</strong></td><td>Attend CUCAI as Student Club Partner</td><td><strong>Host a one-day HPC workshop at Queen's</strong></td><td><strong>Host a regional multi-school event</strong></td></tr>
+          <tr><td><strong>Infrastructure</strong></td><td>Frontenac + Pi teaching cluster</td><td>Dedicated CAC team server; Pi cluster v2</td><td>Named allocation; possible link to the Kingston sovereign facility</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout">
+      <p><strong>The dependency that matters most:</strong> the SC main track requires a <em>vendor partner</em>, and vendor relationships take 18–24 months to build. That means the introductory conversations with Dell, HPE, Lenovo and Supermicro belong in <strong>2026–27</strong>, even though they cannot be used until SC28. Starting them late is the single most common way student teams stay stuck in the virtual tracks indefinitely.</p>
+    </div>
+  </section>
+
+  <section id="s22b">
+    <div class="sec-head"><div class="kicker">22b · Funnel</div><h2>The recruitment funnel, with real numbers</h2></div>
+    <p class="col">"Recruit more members" is not a plan either. This models the funnel explicitly so the Education and Comms leads know what to optimise, and what a healthy conversion rate looks like.</p>
+
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Stage</th><th class="num">Target</th><th>Mechanism</th><th>Realistic conversion</th></tr></thead>
+        <tbody>
+          <tr><td>Aware of QHPC</td><td class="num">600+</td><td>Club fair traffic, ECE + Physics/Math/Computing faculty emails, EngSoc newsletter, first-year course client project</td><td>—</td></tr>
+          <tr><td>Signed up (newsletter/Discord)</td><td class="num">150</td><td>QR code at fairs pointing to the newsletter, not Instagram</td><td>~25% of aware</td></tr>
+          <tr><td>Attended ≥1 session</td><td class="num">80</td><td>Kickoff meeting; low-friction first session</td><td>~50% of signups</td></tr>
+          <tr><td>Active (≥3 sessions)</td><td class="num">40</td><td>Foundations cohort structure; buddy pairing with a First-Year Rep</td><td>~50% of attendees</td></tr>
+          <tr><td>Placed in a Sprint by December</td><td class="num">30</td><td>The December placement deadline (Hyperloop's mechanic)</td><td>~75% of active</td></tr>
+          <tr><td>Competition team + alternates</td><td class="num">8</td><td>Selected on Sprint performance in January</td><td>~25% of placed</td></tr>
+          <tr><td>Returns next year</td><td class="num">25+</td><td>The real measure of whether the year worked</td><td>~60% of active</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>Where funnels actually leak, and the fix</h3>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Leak</th><th>Symptom</th><th>Fix</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Signup → first session</strong></td><td>Big list, empty room</td><td>Personal message before the first session, not a broadcast. Name the person.</td></tr>
+          <tr><td><strong>Session 1 → session 3</strong></td><td>The October collapse</td><td>Foundations gives a reason to return on a schedule. Anyone missing two consecutive sessions gets a <em>personal</em> check-in, not an automated reminder.</td></tr>
+          <tr><td><strong>Active → placed</strong></td><td>People attend but never commit</td><td>The December deadline forces a decision. Ambiguity is what kills commitment.</td></tr>
+          <tr><td><strong>Year 1 → year 2</strong></td><td>Annual reset</td><td>Give second-years a title and a real responsibility — a Sprint lead role — before they drift.</td></tr>
+          <tr><td><strong>Non-engineering entry</strong></td><td>Only ECE students apply</td><td>Post the §33 roles separately with faculty-specific language, and lead with the award-winning no-code CUCAI papers as proof.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout violet">
+      <p><strong>The one metric to instrument from week one:</strong> attendance. A sign-in sheet at every session, entered into a single sheet. It is the only number that tells you by November whether the year is working — while there is still time to change it. Hyperloop runs 100+ members; aQuatonomous went 35 → 80 in a year. Neither did it by accident.</p>
+    </div>
+  </section>
+
+  <section id="s23">
+    <div class="sec-head"><div class="kicker">23 · Measurement</div><h2>What to count</h2></div>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Measure</th><th>Baseline</th><th>Target 2026–27</th></tr></thead>
+        <tbody>
+          <tr><td>Active members (≥3 sessions)</td><td>Not tracked</td><td>40+</td></tr>
+          <tr><td>Sprints completed</td><td>0 formally tracked</td><td>4</td></tr>
+          <tr><td>Research topics assigned from §14</td><td>0</td><td>8</td></tr>
+          <tr><td>Competition applications submitted</td><td>0</td><td>3 (ISC, SCC, SCC Connect)</td></tr>
+          <tr><td>Consulting engagements (§16)</td><td>0</td><td>2</td></tr>
+          <tr><td>Income lines beyond the Dean's Fund</td><td>0</td><td>2</td></tr>
+          <tr><td>Exec roles filled (of ~20 in §04)</td><td>3</td><td>12+</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s24">
+    <div class="sec-head"><div class="kicker">24 · Risk</div><h2>What is most likely to go wrong</h2></div>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Risk</th><th>Likelihood</th><th>Mitigation</th></tr></thead>
+        <tbody>
+          <tr><td>Dean's Fund award far under ask</td><td><span class="pill no">High</span></td><td>Budget at 40%; build in-kind and cloud-credit lines by December</td></tr>
+          <tr><td>ISC application window missed</td><td><span class="pill no">High if unwatched</span></td><td>Named weekly owner from 1 August; draft in October</td></tr>
+          <tr><td>Twenty new roles, nobody applies</td><td><span class="pill">Medium</span></td><td>Fill the six "new" seats first; let the rest grow over two years, not one</td></tr>
+          <tr><td>Research Branch becomes busywork</td><td><span class="pill">Medium</span></td><td>Every topic tagged with a real output format and, where possible, a real partner</td></tr>
+          <tr><td>Design-team clients never materialise</td><td><span class="pill">Medium</span></td><td>Start with one warm pitch (Hyperloop or aQuatonomous) rather than five cold ones</td></tr>
+          <tr><td>Advisor unavailable at deadline</td><td><span class="pill">Medium</span></td><td>Ask in September; have a second named authorised grad student</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ================= PART VII ================= -->
+  <div class="part"><span class="part-n">Part VII</span><span class="part-t">Execution</span></div>
+
+  <section id="s25">
+    <div class="sec-head"><div class="kicker">25 · Now</div><h2>The first thirty days</h2></div>
+    <div class="checks">
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Check isc-hpc.com for the ISC 2027 SCC window — starting 1 August</span><span class="check-who">Tech</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Contact Brandon at the CAC about the team's own server — target week-1 access for returning members</span><span class="check-who">Tech</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Post the full ~20-seat org chart on Breezy; fill the six new seats first</span><span class="check-who">Pres</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Remove Winter Classic from LinkedIn About text and recruitment materials</span><span class="check-who">Comms</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Ask Ryan Grant to serve as competition advisor for 2026–27</span><span class="check-who">Pres</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Draft the preliminary budget; register for the October DDF workshop</span><span class="check-who">Finance</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Order the club banner from Printfusion on the EngSoc card</span><span class="check-who">Finance</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Buy the domain and deploy the existing Next.js site</span><span class="check-who">Comms</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Stand up the newsletter and the club-fair QR code</span><span class="check-who">Comms</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Pull 8 topics from §14 into the Fall Sprint 1/2 rotation</span><span class="check-who">Research</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Send one warm pitch to a peer design team using the §16 script</span><span class="check-who">Consulting</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Email the relevant first-year course coordinator about a QHPC client project, aQuatonomous-style</span><span class="check-who">Consulting</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Build the sponsor target list and a one-page in-kind hardware ask</span><span class="check-who">Sponsorship</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Email chair@cucai.ca about Student Club Partner status for 2027</span><span class="check-who">Pres</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Reach out to Queen's Women in Design about an HPC 101 session</span><span class="check-who">DEI</span></div>
+      <div class="check"><span class="check-box">☐</span><span class="check-what">Verify org access and credentials handover for all incoming execs</span><span class="check-who">Pres</span></div>
+    </div>
+  </section>
+
+  <section id="s25b">
+    <div class="sec-head"><div class="kicker">25b · The document set</div><h2>Everything that accompanies this plan</h2></div>
+    <p class="col">This plan is the strategy. Twelve companion documents carry the execution detail. Nothing here is intended to be read cover to cover — the point is that when a director needs a specific thing, it exists.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Document</th><th>What it is</th><th>Who uses it</th></tr></thead>
+        <tbody>
+          <tr class="grp"><td colspan="3">Strategy</td></tr>
+          <tr><td><strong>QHPC 2026–27 Operating Plan</strong><br><span style="color:var(--ink-3)">this document · 55 sections</span></td><td>Structure, program, finance, sponsorship, governance, risk, execution calendar</td><td>President; all execs</td></tr>
+          <tr><td><strong>Compute-Rich, Capital-Poor Strategy</strong></td><td>How to run the whole programme on a zero-dollar budget; the research catalogue re-scored by cost; seven decision rules</td><td>President; VP Ops &amp; Finance</td></tr>
+          <tr class="grp"><td colspan="3">Money and partnerships</td></tr>
+          <tr><td><strong>Sponsorship &amp; Partnership Playbook</strong></td><td>Real dollar benchmarks from a peer Queen's team, a six-tier target list sorted by warmth, four outreach templates, the national peer network</td><td>Director of Sponsorship; Director of Consulting</td></tr>
+          <tr><td><strong>Sponsorship One-Pager</strong><br><span style="color:var(--ink-3)">designed; sendable as-is</span></td><td>The document you actually send a prospective sponsor</td><td>Director of Sponsorship</td></tr>
+          <tr class="grp"><td colspan="3">Competition and research intelligence</td></tr>
+          <tr><td><strong>Competition Application Draft</strong></td><td>All six SCC sections written out substantively, every placeholder marked, plus a pre-submission checklist</td><td>VP Technical; President</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout">
+      <p><strong>If you only hand three things to the incoming exec:</strong> this plan and the Sponsorship Playbook. Those two cover strategy, operations, and where the money comes from. Everything else is reference material that becomes useful when a specific question arises.</p>
+    </div>
+
+    <h3>Routing table — which document answers which question</h3>
+    <p class="col">The failure mode of a document set this size is that nobody knows which one to open. Route by the question, not by the title.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>The question someone actually asks</th><th>Open this</th></tr></thead>
+        <tbody>
+          <tr><td>"A company asked what we need. What do we send them?"</td><td>Sponsorship One-Pager as-is; the Playbook for the follow-up conversation</td></tr>
+          <tr><td>"Can we afford this?"</td><td>§37 pro-forma budget here, then the Compute-Rich, Capital-Poor strategy for the zero-dollar version</td></tr>
+          <tr><td>"Which competition is actually open right now?"</td><td>§01 and §09 here — and re-verify against the organiser's site before acting</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout info">
+      <p><strong>A standing rule for this document set:</strong> the research volumes are the authority on how work is done; this plan is the authority on what work is chosen and who owns it. Where the two disagree, the volumes win on method and this plan wins on priority. Any director noticing a genuine contradiction should fix it in whichever document is wrong rather than working around it — a document set that quietly contradicts itself stops being used within a term.</p>
+    </div>
+  </section>
+
+  <section id="s26">
+    <div class="sec-head"><div class="kicker">26 · Sources</div><h2>What this plan is built on</h2></div>
+    <ul class="col">
+      <li>The QHPC Transition Manual 2025–26 (provided directly).</li>
+      <li>The club's own <span class="mono">2025-2026_teams_files</span> repository: the 2023–25 org-chart drawio and canvas files, the "Organizing a High-Performance Team" and "QSCCT Strategy" strategy canvases, and the grad mentors' "QHPC Planning 2025–26" deck — the direct source for the Sprint Model and the week-by-week calendar in §10–11.</li>
+      <li>A live LinkedIn benchmark of QMIND, Queen's Relectric, Smith Hyperloop, QADT, aQuatonomous, and CUCAI, read directly in July 2026.</li>
+      <li>Public pages for the Centre for Advanced Computing, Smith Engineering's research centres, and Queen's School of Computing's research groups, used to build the partnership list in §17.</li>
+      <li>Public competition pages for ISC, SC/SCC, SCC Connect, Winter Classic, and CUCAI.</li>
+      <li>The Queen's Gazette, SFU News, Bell's own newsroom, and Datacenter Dynamics coverage of the January–March 2026 Bell/Queen's/SFU sovereign AI supercomputing MOU.</li>
+      <li>Live pages for cucai.ca and qmind.ca, including sponsor logos and alt text read directly from each site, used to build the researched sponsorship target list in §19 and the partnership additions in §17.</li>
+      <li>Public pages for the Digital Research Alliance of Canada (Explora) and the Dunin-Deshpande Queen's Innovation Centre.</li>
+    </ul>
+    <p class="footnote">ISC 2027 and SC27 dates are extrapolated from published 2026 cycles and must be confirmed before anything is planned around them. Where a specific staff contact wasn't already named in QHPC's own materials, this plan deliberately points to a department or office rather than a guessed individual. Instagram accounts could not be read programmatically in this research pass; the peer-channel benchmark in §20 is LinkedIn-only.</p>
+  </section>
+
+  <!-- ================= PART VII-B — TECHNICAL PLAYBOOKS ================= -->
+  <div class="part"><span class="part-n">Part VII-B</span><span class="part-t">Technical execution playbooks</span><span class="part-d">— how to actually run the work, step by step</span></div>
+
+  <section id="s26d">
+    <div class="sec-head"><div class="kicker">26d · Competition</div><h2>Competition preparation — what to actually practise</h2></div>
+    <p class="col">"Train for the competition" is not a plan. These are the specific skills scored, and how to drill each.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Scored skill</th><th>What good looks like</th><th>Drill</th></tr></thead>
+        <tbody>
+          <tr><td><strong>HPL tuning</strong></td><td>Systematically finding near-optimal <span class="mono">N</span>, <span class="mono">NB</span>, <span class="mono">P×Q</span> for a given machine, and explaining <em>why</em></td><td>Runbook 1, repeatedly, on different node counts. Keep a tuning log so the reasoning is transferable.</td></tr>
+          <tr><td><strong>HPCG</strong></td><td>Understanding why HPCG scores are a small fraction of HPL — memory-bandwidth-bound vs compute-bound</td><td>Run both on identical hardware; explain the gap using STREAM results.</td></tr>
+          <tr><td><strong>Application builds under time pressure</strong></td><td>Building an unfamiliar scientific code from source, with dependencies, quickly</td><td><strong>Timed build drills.</strong> Pick a code nobody has built before; two-hour limit. This is the most under-practised competition skill.</td></tr>
+          <tr><td><strong>Power management</strong></td><td>Staying under a power cap without wrecking performance</td><td>Practise CPU frequency scaling and core-count tradeoffs; measure the performance cost of each.</td></tr>
+          <tr><td><strong>Rapid debugging</strong></td><td>Diagnosing a failed job from log output alone</td><td>Have a senior member deliberately break a configuration; time the fix.</td></tr>
+          <tr><td><strong>The judged interview</strong></td><td>Explaining decisions and tradeoffs clearly, admitting what you don't know</td><td>Mock interviews with Ryan Grant and Curtis Shorts. <strong>30–40 minutes, panel format</strong>, matching the real thing.</td></tr>
+          <tr><td><strong>Team coordination</strong></td><td>Six people not blocking each other across a 48-hour window</td><td>The mock competition — assign explicit roles and a comms protocol before it starts.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="callout alert">
+      <p><strong>The most commonly underestimated item is the build drill.</strong> Teams lose competitions not because they can't tune HPL, but because they spend six of their forty-eight hours fighting a dependency chain on an application they'd never compiled. Practise on unfamiliar codes, under a clock, with no internet-search assistance where the rules restrict it.</p>
+    </div>
+  </section>
+
+  <!-- ================= PART VIII — NEW ================= -->
+  <div class="part"><span class="part-n">Part VIII</span><span class="part-t">Governance &amp; risk infrastructure</span><span class="part-d">— running QHPC like an org that expects to still exist in ten years</span></div>
+
+  <section id="s27">
+    <div class="sec-head"><div class="kicker">27 · Governance</div><h2>A Board and a one-page charter</h2></div>
+    <p class="col">Three-person clubs don't need governance. A twenty-seat organisation running consulting engagements, handling sponsor money, and touching other people's research data does. This doesn't need to be heavy — it needs to exist and be written down.</p>
+
+    <h3>The Board of Advisors — distinct from the exec</h3>
+    <p class="col">The exec (§04) runs the year. The Board exists so the year isn't the only thing anyone is thinking about. Meets once a term, thirty minutes, no operational decisions — only direction, conflict resolution, and continuity.</p>
+    <div class="cards">
+      <div class="card"><div class="role-meta">Faculty Advisor</div><h5>Ryan Grant</h5><ul><li>Signs the SCC application</li><li>Institutional credibility with ECE and CAC</li></ul></div>
+      <div class="card"><div class="role-meta">Graduate Mentor(s)</div><h5>Curtis Shorts + rotating co-supervisors from §17</h5><ul><li>Technical content authority</li><li>Co-supervises Research Branch topics</li></ul></div>
+      <div class="card"><div class="role-meta">CAC Liaison</div><h5>Brandon (or successor)</h5><ul><li>Infrastructure and account provisioning</li><li>Escalation path for the compute-utility program, §16</li></ul></div>
+      <div class="card"><div class="role-meta">Immediate Past President</div><h5>The outgoing President, one year</h5><ul><li>The single best anti-reset mechanism CUCAI has — copy it exactly</li><li>Answers "why did we do it this way" questions the manual can't</li></ul></div>
+      <div class="card"><div class="role-meta">Industry Advisors (informal)</div><h5>Ian Karlin, Brooke Henderson, and future alumni</h5><ul><li>No obligations — a standing invitation to weigh in when asked</li><li>First call for sponsorship warm intros</li></ul></div>
+      <div class="card"><div class="role-meta">Student-at-Large</div><h5>Elected by the general membership</h5><ul><li>Voice for members with no exec seat</li><li>Raises culture or conduct issues directly to the Board, bypassing the exec if needed</li></ul></div>
+    </div>
+
+    <h3>The one-page charter</h3>
+    <p class="col">Adopt this formally at the first exec meeting of the year — it's the constitution the objective hierarchy in §08 deserves, made procedural:</p>
+    <ol class="col">
+      <li><strong>Purpose:</strong> the top-level objective from §08, verbatim.</li>
+      <li><strong>Decision rights:</strong> the President breaks ties; each VP has final say within their own portfolio; anything touching money above a threshold (set it — e.g. $200) needs two exec signatures.</li>
+      <li><strong>Removal process:</strong> the culture doc already says persistent dishonesty or contempt for teammates is cause for removal — the charter specifies <em>how</em>: a Board majority vote, with the affected person given a chance to respond first.</li>
+      <li><strong>Amendment process:</strong> the strategy is "provisional, not dogma" (§08) — formalise that as a simple majority exec vote to change any part of this plan, logged in the transition manual with the reason.</li>
+      <li><strong>Conflict of interest:</strong> any exec with a personal or financial stake in a sponsorship or consulting decision recuses from that vote.</li>
+    </ol>
+    <div class="callout">
+      <p><strong>Why bother at this scale:</strong> the moment QHPC runs paid or in-kind consulting engagements (§16) and handles sponsor and Dean's Fund money in the same year, "we'll figure it out when it comes up" stops being a workable governance model. Writing four paragraphs now is cheaper than an argument in March.</p>
+    </div>
+  </section>
+
+  <section id="s28">
+    <div class="sec-head"><div class="kicker">28 · Committees</div><h2>Standing committees — where portfolios have to talk to each other</h2></div>
+    <p class="col">A twenty-seat org chart creates silos by design. Committees are the deliberate seams that stop that from happening — each pulls two or three directors from different VP lines, meets monthly, and reports to the President.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Committee</th><th>Draws from</th><th>Owns</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Competition Strategy</strong></td><td>VP Technical, Director of Research, Competition Captains</td><td>Which competitions to enter, the training plan, the mock-comp format</td></tr>
+          <tr><td><strong>Sponsorship &amp; Grants</strong></td><td>Director of Sponsorship, Director of Finance, Director of Consulting</td><td>The ask calendar, sponsor vetting (§32), grant applications (§38)</td></tr>
+          <tr><td><strong>DEI &amp; Accessibility</strong></td><td>DEI Officer, People Ops, Events Coordinator</td><td>Outreach, event accessibility, the SCC diversity narrative</td></tr>
+          <tr><td><strong>Risk &amp; Safety</strong></td><td>VP Ops &amp; Finance, Director of Cluster Ops, President</td><td>The safety plan, sanctioning forms, hardware custody (§31, §39)</td></tr>
+          <tr><td><strong>Alumni &amp; Fundraising</strong></td><td>Director of Mentorship, Director of Sponsorship</td><td>The Fellows program (§35), long-term giving, speaker pipeline</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Five committees, each meeting monthly, each with a one-page written output — this is a small enough overhead that it does not need its own hires; every seat on it is already a director elsewhere in §05.</p>
+  </section>
+
+  <section id="s29">
+    <div class="sec-head"><div class="kicker">29 · Legal</div><h2>Contracts and IP for the consulting program</h2></div>
+    <p class="col">The moment §16 becomes real — QHPC running compute for Hyperloop, or for a department — someone has to answer "who owns the results, and what happens if it goes wrong." This is exactly the kind of problem a Law student finds genuinely interesting, and it's a real, resume-worthy project for one.</p>
+    <h3>A lightweight engagement template — draft this with a Law-student volunteer, then have EngSoc or Queen's Legal Counsel review it before first use</h3>
+    <ul class="col">
+      <li><strong>Scope of work</strong> — one paragraph: what QHPC will run, for whom, by when.</li>
+      <li><strong>Data and IP ownership</strong> — the client (design team or department) owns their design data by default; QHPC retains the right to publish the general methodology and benchmark numbers with the client's sign-off, never their proprietary design details without permission.</li>
+      <li><strong>Compute allocation and responsible use</strong> — what resources, for how long, and what "done" looks like.</li>
+      <li><strong>Liability limitation</strong> — QHPC provides best-effort student work, not a warranted professional service; this needs to be explicit so nobody assumes competition-grade guarantees.</li>
+      <li><strong>Confidentiality</strong> — a short clause covering anything the client shares that isn't meant to be public.</li>
+      <li><strong>Sign-off</strong> — both team captains, plus the faculty advisor countersigning anything above a small effort threshold.</li>
+    </ul>
+    <div class="callout alert">
+      <p><strong>This is a template, not legal advice.</strong> Treat every clause above as a starting draft. Anything involving money changing hands, a corporate sponsor, or third-party data should go past EngSoc's own governance contacts or Queen's Legal Counsel before QHPC signs it.</p>
+    </div>
+  </section>
+
+  <section id="s31">
+    <div class="sec-head"><div class="kicker">31 · Safety</div><h2>Physical and liability risk</h2></div>
+    <ul class="col">
+      <li><strong>The 2023 team safety plan is already in the repo</strong> — update and re-sign it annually rather than starting from a blank page; it's what a design-team-status conversation (§21) will ask for anyway.</li>
+      <li><strong>Hardware work (soldering, wiring the Pi cluster, rack assembly)</strong> happens supervised, with basic PPE, never solo late at night.</li>
+      <li><strong>Off-campus activity</strong> — any competition travel, external workshop, or client site visit needs the EngSoc sanctioning form, confirmed with the VP Student Affairs ahead of time.</li>
+      <li><strong>Venue accessibility</strong> — confirm Dunning 10's wheelchair access and whether a hearing loop or captioning is available for guest talks; ask before someone has to.</li>
+      <li><strong>An emergency contact sheet</strong> for every in-person event, held by the Events Coordinator.</li>
+    </ul>
+  </section>
+
+  <section id="s32">
+    <div class="sec-head"><div class="kicker">32 · War-gaming</div><h2>Scenario planning — every branch that matters</h2></div>
+    <p class="col">A plan this detailed is only as good as its worst-case branches. Ten scenarios, worked through in advance, so nobody is improvising during the actual crisis.</p>
+    <div class="topics">
+      <div class="topic"><div class="topic-n">01</div><div class="topic-b"><strong>Dean's Donation Fund awards $0</strong><p>The core program survives regardless — ISC virtual and SCC Connect are already zero-hardware, zero-travel. Cut anything travel- or merch-related; lean entirely on in-kind hardware and cloud credits (§38).</p></div></div>
+      <div class="topic"><div class="topic-n">02</div><div class="topic-b"><strong>ISC rejects the application</strong><p>Run the same benchmark suite as an unofficial "shadow" entry against public ISC problem sets for training value, reapply next cycle with a stronger institutional-support section, and put full weight behind SC27 SCC Connect instead.</p></div></div>
+      <div class="topic"><div class="topic-n">03</div><div class="topic-b"><strong>A key exec resigns mid-year</strong><p>This is why §05 pairs a Director under every VP — the Director is the trained backup. Two VPs share the portfolio on an interim basis rather than leaving it vacant.</p></div></div>
+      <div class="topic"><div class="topic-n">04</div><div class="topic-b"><strong>Cluster hardware is stolen or damaged</strong><p>Ask EngSoc's General Manager whether registered-club equipment is covered under any Queen's or EngSoc property policy. Keep the build fully documented and reproducible (§15) so a replacement set can be re-imaged in a day, not a month.</p></div></div>
+      <div class="topic"><div class="topic-n">05</div><div class="topic-b"><strong>Attendance collapses after the October midterm slump</strong><p>The Discord-plus-newsletter design in §20 is deliberately async-friendly. Add a specific trigger: anyone who misses two consecutive Sprint sessions gets a personal check-in message, not just an automated reminder.</p></div></div>
+      <div class="topic"><div class="topic-n">06</div><div class="topic-b"><strong>A consulting engagement goes badly</strong><p>Start with exactly one pilot engagement in §16, not five simultaneous ones. The engagement template in §29 sets scope and expectations up front; run a written retro afterward regardless of outcome.</p></div></div>
+      <div class="topic"><div class="topic-n">07</div><div class="topic-b"><strong>A prospective sponsor's values conflict with the club's</strong><p>A one-page sponsor-vetting checklist for the Sponsorship Director, with any borderline case escalated to an exec vote rather than a unilateral yes.</p></div></div>
+      <div class="topic"><div class="topic-n">08</div><div class="topic-b"><strong>A competing club launches covering similar ground</strong><p>Differentiate on the compute-utility positioning in §16 — an infrastructure asset is much harder to replicate overnight than a brand.</p></div></div>
+      <div class="topic"><div class="topic-n">09</div><div class="topic-b"><strong>Both the faculty advisor and graduate mentor become unavailable</strong><p>The partnership list in §17 doubles as a backup-advisor bench — Physics, Computing, and ePOWER contacts are all plausible substitutes with advance notice.</p></div></div>
+      <div class="topic"><div class="topic-n">10</div><div class="topic-b"><strong>International travel (an ISC onsite final, or the stretch option in §45) becomes financially or logistically impossible</strong><p>Set a hard decision deadline eight weeks out: secure the funding and visas by then, or withdraw gracefully to the virtual track rather than scrambling at the last minute.</p></div></div>
+    </div>
+  </section>
+
+  <!-- ================= PART IX — NEW ================= -->
+  <div class="part"><span class="part-n">Part IX</span><span class="part-t">Talent for every faculty</span><span class="part-d">— HPC is interdisciplinary; the org chart should look like it</span></div>
+
+  <section id="s33">
+    <div class="sec-head"><div class="kicker">33 · Extended bench</div><h2>Roles for every faculty at Queen's — not just Engineering and Commerce</h2></div>
+    <p class="col">§04–05 covers the twenty-seat core that runs the year day to day. This is the extended bench — real, useful, resume-worthy roles that let a student from any faculty plug in without pretending to be an engineer. None of these require code.</p>
+    <div class="cards">
+      <div class="card">
+        <div class="role-meta">Faculty of Law</div>
+        <h5>Student Counsel</h5>
+        <ul><li>Drafts and maintains the consulting engagement template, §29</li><li>Reviews sponsorship contracts before signature</li></ul>
+        <div class="fit">A genuine transactional-law project, not busywork</div>
+      </div>
+      <div class="card">
+        <div class="role-meta">Faculty of Law</div>
+        <h5>Compliance &amp; Privacy Officer</h5>
+        <ul><li>Owns the data classification policy, §30</li><li>First point of contact for any dataset with a grey area</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Faculty of Education</div>
+        <h5>Curriculum Pedagogy Advisor</h5>
+        <ul><li>Improves how the Foundations cohort actually teaches, not just what it covers</li><li>A natural joint research project with Education faculty on teaching HPC to novices</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Health Sciences / Kinesiology</div>
+        <h5>Wellness &amp; Accessibility Officer</h5>
+        <ul><li>Runs the burnout check-ins the culture doc calls for</li><li>Partners with the Biomotion Lab, §17, on any motion-capture-adjacent research</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Environmental Studies / Geography</div>
+        <h5>Sustainability Officer</h5>
+        <ul><li>Owns the carbon-accounting research topic, §14 no. 34</li><li>Coordinates e-waste recycling of retired hardware, §40</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Global Development Studies</div>
+        <h5>International &amp; Exchange Coordinator</h5>
+        <ul><li>Travel, visa, and insurance logistics for any onsite competition, §45</li><li>Builds relationships with international peer clubs for the survey topic, §14 no. 35</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Psychology</div>
+        <h5>People Experience Researcher</h5>
+        <ul><li>Runs a real member-satisfaction survey each term</li><li>Turns the culture doc's tenets from aspiration into measured outcomes</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">English / Languages</div>
+        <h5>Technical Writing Editor</h5>
+        <ul><li>Polishes every Research Branch write-up before publication</li><li>Translates recruitment material for international and exchange students</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Dan School of Drama &amp; Music / Film</div>
+        <h5>Media Producer</h5>
+        <ul><li>Runs the "Cluster Chats" series, §43</li><li>Event photography and videography</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Fine Art / Art History</div>
+        <h5>Visual Designer</h5>
+        <ul><li>Owns the brand guidelines, §41, distinct from the Web Lead's job</li><li>Merchandise and print design</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Political Studies / Public Policy</div>
+        <h5>Government &amp; Institutional Relations</h5>
+        <ul><li>Liaises with the AMS and, longer-term, Kingston municipal data initiatives</li><li>Tracks anything in university policy that affects design-team status, §21</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Smith Business — MMA</div>
+        <h5>Data &amp; Analytics Officer</h5>
+        <ul><li>Builds the organisational metrics dashboard, §23, from real attendance and funnel data</li><li>A direct, resume-ready analytics project for a Master of Management Analytics student</li></ul>
+      </div>
+      <div class="card">
+        <div class="role-meta">Any grad program</div>
+        <h5>Graduate Advisory Council</h5>
+        <ul><li>A standing council of grad students (Physics, Computing, Chemistry, and beyond) who co-supervise Research Branch topics alongside Curtis Shorts</li><li>Widens the advisor bench well past one person</li></ul>
+      </div>
+    </div>
+    <div class="callout violet">
+      <p><strong>The recruiting line that actually works:</strong> "You don't need to know Linux to help run a supercomputing club." Every card above is true, specific, and true regardless of major — that's what gets a Law or Kinesiology student to actually read the posting instead of assuming it says "engineers only."</p>
+    </div>
+
+    <h3>Hard evidence for the postings — from the CUCAI corpus</h3>
+    <p class="col">Don't assert that non-technical students can contribute. Show them four papers, all by Queen's undergraduates, none containing a single line of code:</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Paper</th><th class="num">Words</th><th>Method</th><th>Why it's the argument</th></tr></thead>
+        <tbody>
+          <tr><td><strong>AI consciousness and the evolution of labour ethics: Reframing historical materialism</strong><br><span style="color:var(--ink-3)">5 Queen's students, 2025</span></td><td class="num">6,343</td><td>Marx's historical materialism as analytical framework</td><td><strong>🏆 Won the Ethical Development award.</strong> No model, no dataset, no experiment.</td></tr>
+          <tr><td><strong>Generative Music AI's $350 Million Problem</strong><br><span style="color:var(--ink-3)">5 Queen's students, 2025</span></td><td class="num">12,934</td><td>Legal + economic analysis of copyright and training data (Suno/Udio)</td><td><strong>The longest paper in the entire two-year corpus contains no code.</strong></td></tr>
+          <tr><td><strong>Beyond Bill C-27: From AI Legislative Gaps to a Reformed AI and Data Act</strong><br><span style="color:var(--ink-3)">5 Queen's students, 2026</span></td><td class="num">8,177</td><td>Stated verbatim: "legislative analysis, case studies, and comparison with international models"</td><td>A full statutory critique — PIPEDA, CPPA, AIDA — with proposed amendments. This is a law paper.</td></tr>
+          <tr><td><strong>B.A.I.L.I.F.F.: Bias Analysis in Interactive Legal Intelligence &amp; Fairness Framework</strong><br><span style="color:var(--ink-3)">Solo-authored, 2026</span></td><td class="num">3,004</td><td>Includes a "Threats to Validity" section</td><td>Short, solo, methodologically rigorous — the most achievable entry point of the four.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col"><strong>And the pattern underneath it:</strong> cross-referencing author lists across both years, <strong>Kate Sigurdson</strong> co-authored both the award-winning 2025 consciousness paper <em>and</em> the 2026 Bill C-27 paper; <strong>Kay Yan</strong> co-authored the 2025 music-copyright paper <em>and</em> authored a 2026 paper on bias auditing in financial AI. These students are building genuine multi-year publication records in AI policy without writing code. That's a career track, not a token gesture — and it's the single most persuasive thing you can put in front of a Law or Political Studies applicant.</p>
+  </section>
+
+  <section id="s34">
+    <div class="sec-head"><div class="kicker">34 · Lifecycle</div><h2>The member journey — three tracks, one club</h2></div>
+    <p class="col">Three different students should be able to look at this and each see themselves in year three.</p>
+
+    <h3>Track A — the technical path</h3>
+    <div class="timeline">
+      <div class="tl-row"><div class="tl-when">Day 1</div><div class="tl-body"><ul><li>Club fair QR code → newsletter and Discord</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Week 1</div><div class="tl-body"><ul><li>First Foundations session; paired with a First-Year Rep buddy</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Term 1</div><div class="tl-body"><ul><li>Foundations certificate; joins a Sprint on the systems side</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 2</div><div class="tl-body"><ul><li>Becomes a Sprint lead; sits on the Competition Team as an alternate</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 3</div><div class="tl-body"><ul><li>Director of Cluster Ops or Applications; competes at SC or ISC for real</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Alumni</div><div class="tl-body"><ul><li>Joins the Fellows program, §35; returns as a guest speaker or industry advisor</li></ul></div></div>
+    </div>
+
+    <h3>Track B — the research path</h3>
+    <div class="timeline">
+      <div class="tl-row"><div class="tl-when">Day 1</div><div class="tl-body"><ul><li>Joins via a departmental email (Physics, Chemistry, Environmental Studies) rather than a club fair</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Term 1</div><div class="tl-body"><ul><li>Picks a domain topic from §14 Section IV, paired with a grad co-supervisor from §33's Advisory Council</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 2</div><div class="tl-body"><ul><li>Co-authors a write-up submitted to CUCAI or as a department poster</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 3</div><div class="tl-body"><ul><li>Director of Research; owns topic curation and department partnerships, §17</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Alumni</div><div class="tl-body"><ul><li>Goes to grad school or industry citing a real undergraduate research output</li></ul></div></div>
+    </div>
+
+    <h3>Track C — the business/ops path</h3>
+    <div class="timeline">
+      <div class="tl-row"><div class="tl-when">Day 1</div><div class="tl-body"><ul><li>Sees a Breezy posting for Finance, Marketing, or Consulting — not a technical one</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Term 1</div><div class="tl-body"><ul><li>Shadow-supports the Director of Sponsorship or Finance; learns the DDF and BoE process directly</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 2</div><div class="tl-body"><ul><li>Owns a portfolio directly — the sponsorship deck, the newsletter, or the consulting pipeline</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Year 3</div><div class="tl-body"><ul><li>VP Operations &amp; Finance or VP Communications &amp; Growth</li></ul></div></div>
+      <div class="tl-row"><div class="tl-when">Alumni</div><div class="tl-body"><ul><li>A real "ran a $X sponsorship pipeline for a student org" line on a Commerce resume</li></ul></div></div>
+    </div>
+  </section>
+
+  <section id="s35">
+    <div class="sec-head"><div class="kicker">35 · Alumni</div><h2>The Fellows program</h2></div>
+    <ul class="col">
+      <li><strong>QHPC Fellows</strong> — any graduating member who completed a Sprint, a Research Branch topic, or an exec term gets a standing invitation back as a speaker, judge for the mock competition, or informal mentor.</li>
+      <li><strong>An annual "state of the cluster" letter</strong> to the Fellows list — five minutes to write, keeps alumni as a live network instead of a one-time thank-you.</li>
+      <li><strong>Office Hours</strong> — a termly, optional video call where a Fellow takes questions from current members. Ian Karlin and Brooke Henderson are the first two obvious invitees once they've spoken once.</li>
+    </ul>
+  </section>
+
+  <section id="s36">
+    <div class="sec-head"><div class="kicker">36 · Recognition</div><h2>A contribution system, not just a resume line</h2></div>
+    <p class="col">Sprints, Research Branch topics, open-source contributions, and consulting engagements are all trackable units of work. Make that visible.</p>
+    <ul class="col">
+      <li><strong>A simple leaderboard</strong> (Discord bot or a shared sheet) tracking Sprints completed, topics published, and engagements delivered — not for competition's sake, but so quiet contributors get seen.</li>
+      <li><strong>End-of-term recognition</strong> at the social: a few named awards drawn directly from what actually happened that term (best write-up, most improved, best first-year contribution) rather than generic categories.</li>
+      <li><strong>Every completed Sprint or topic goes in the person's own portfolio</strong>, not just the club's — a one-line write-up they can paste into a resume or LinkedIn post, prepared by the Content &amp; Publications director as a standard service.</li>
+    </ul>
+  </section>
+
+  <!-- ================= PART X — NEW ================= -->
+  <div class="part"><span class="part-n">Part X</span><span class="part-t">Money, infrastructure &amp; sustainability</span></div>
+
+  <section id="s37">
+    <div class="sec-head"><div class="kicker">37 · Budget</div><h2>Pro-forma — three scenarios</h2></div>
+    <p class="col">Illustrative planning figures, not quotes — replace every number with a real one once vendors and the DDF outcome are known. The point is the shape of the budget, not the digits.</p>
+    <div class="scroller">
+      <table class="wide">
+        <thead><tr><th>Line item</th><th class="num">Conservative (30% DDF)</th><th class="num">Base (40% DDF)</th><th class="num">Stretch (50%+ sponsorship)</th></tr></thead>
+        <tbody>
+          <tr><td>Cluster hardware &amp; parts</td><td class="num">$600</td><td class="num">$1,200</td><td class="num">$2,500</td></tr>
+          <tr><td>Workshop &amp; training materials</td><td class="num">$150</td><td class="num">$250</td><td class="num">$400</td></tr>
+          <tr><td>Banner, print, club-fair materials</td><td class="num">$200</td><td class="num">$300</td><td class="num">$400</td></tr>
+          <tr><td>Speaker gifts / thank-yous</td><td class="num">$100</td><td class="num">$200</td><td class="num">$300</td></tr>
+          <tr><td>Socials &amp; food</td><td class="num">$250</td><td class="num">$400</td><td class="num">$600</td></tr>
+          <tr><td>CUCAI travel &amp; tickets (delegation)</td><td class="num">$0 (skip)</td><td class="num">$400</td><td class="num">$800</td></tr>
+          <tr><td>Merch COGS (pre-order only)</td><td class="num">$0</td><td class="num">$500 (revenue-covered)</td><td class="num">$1,000 (revenue-covered)</td></tr>
+          <tr><td>Contingency</td><td class="num">$150</td><td class="num">$300</td><td class="num">$500</td></tr>
+          <tr><td><strong>Total planning figure</strong></td><td class="num"><strong>~$1,450</strong></td><td class="num"><strong>~$3,050</strong></td><td class="num"><strong>~$6,500</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Note what's absent even at Stretch: no line for onsite SC/ISC travel or a vendor-hardware SCC entry — those depend on a vendor partnership (§19) that realistically doesn't exist until SC28. The Conservative column should be the one the club can run comfortably on with zero surprises.</p>
+  </section>
+
+  <section id="s39">
+    <div class="sec-head"><div class="kicker">39 · Facilities</div><h2>Equipment and physical space</h2></div>
+    <ul class="col">
+      <li><strong>Asset inventory</strong> — every piece of cluster hardware gets a QR-coded tag and a named custodian, logged in a shared sheet. This is the direct fix for the "hardware walks" risk in §24/§32.</li>
+      <li><strong>Ask ECE or EngSoc for dedicated, lockable storage</strong> — even a single cabinet turns "who has the Pi cluster this week" into a solved problem.</li>
+      <li><strong>A backup/redundant parts kit</strong> — a spare SD card set and one spare Pi board means a single hardware failure never cancels a demo.</li>
+      <li><strong>Insurance</strong> — ask the EngSoc General Manager whether club equipment is covered under any existing property policy before assuming it is or isn't.</li>
+    </ul>
+  </section>
+
+  <section id="s40">
+    <div class="sec-head"><div class="kicker">40 · Sustainability</div><h2>Environmental and financial accessibility</h2></div>
+    <ul class="col">
+      <li><strong>E-waste</strong> — route retired hardware through Queen's existing surplus/e-waste channels rather than the trash; this is a five-minute email, not a program.</li>
+      <li><strong>Carbon accounting</strong> — Research topic 34 (§14) can literally be run on the club's own infrastructure choices, turning an internal decision into a public research output.</li>
+      <li><strong>Financial accessibility</strong> — no member should be blocked by cost. Waive any nominal fees on request, no questions asked, and check whether the Queen's library's laptop-lending program (if one exists) can cover members without a personal machine capable of running the VM setup workshop.</li>
+      <li><strong>Event accessibility</strong> — captioning or a transcript for recorded guest talks costs almost nothing and meaningfully widens who can benefit from the club's best content.</li>
+    </ul>
+  </section>
+
+  <!-- ================= PART XI — NEW ================= -->
+  <div class="part"><span class="part-n">Part XI</span><span class="part-t">Brand system &amp; content engine</span></div>
+
+  <section id="s41">
+    <div class="sec-head"><div class="kicker">41 · Brand</div><h2>Guidelines — written once, applied by everyone</h2></div>
+    <ul class="col">
+      <li><strong>One logo file, one colour palette, one type pairing</strong> — owned by the Visual Designer (§33), used by everyone else without re-deriving it each time.</li>
+      <li><strong>A tone-of-voice note:</strong> direct, specific, a little dry — closer to how this document is written than to exclamation-point marketing copy. Consistency here is what makes a growing club still feel like one organisation.</li>
+      <li><strong>Smith Engineering's logo placement</strong> is a standing requirement from the Dean's Fund, §02 — bake it into the template rather than adding it after the fact each time.</li>
+    </ul>
+  </section>
+
+  <section id="s42">
+    <div class="sec-head"><div class="kicker">42 · Calendar</div><h2>A weekly content rhythm</h2></div>
+    <div class="scroller">
+      <table>
+        <thead><tr><th>Day</th><th>What goes out</th><th>Owner</th></tr></thead>
+        <tbody>
+          <tr><td>Monday</td><td>Weekend/prior-week recap, one photo, two lines</td><td>Content &amp; Publications</td></tr>
+          <tr><td>Wednesday</td><td>Meeting-day reminder and what's on the agenda</td><td>Marketing &amp; Brand</td></tr>
+          <tr><td>Friday</td><td>A resource, a Research Branch highlight, or a member spotlight</td><td>Content &amp; Publications</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="col">Three posts a week is sustainable indefinitely and gives new members something to see between Wednesdays; it's not a burden if it's this templated.</p>
+  </section>
+
+  <section id="s43">
+    <div class="sec-head"><div class="kicker">43 · Media</div><h2>"Cluster Chats" — a light interview series</h2></div>
+    <p class="col">Short, low-production video or audio interviews with alumni, sponsors, and faculty partners — Ian Karlin and Brooke Henderson are the obvious first two guests. Produced by the Media Producer role in §33, hosted wherever the newsletter already lives. This doubles as sponsorship inventory (§19's Gold tier) and as durable recruiting content that outlives a single social post.</p>
+  </section>
+
+  <!-- ================= PART XII — NEW ================= -->
+  <div class="part"><span class="part-n">Part XII</span><span class="part-t">Strategic cadence &amp; synthesis</span></div>
+
+  <section id="s44">
+    <div class="sec-head"><div class="kicker">44 · OKRs</div><h2>Quarterly objectives, cascading from the culture doc</h2></div>
+    <p class="col">§08's objective hierarchy is the "why." This is the "by when," broken into the academic year's four natural quarters.</p>
+    <div class="scroller">
+      <table class="xwide">
+        <thead><tr><th>Quarter</th><th>Portfolio</th><th>Objective</th><th>Key results</th></tr></thead>
+        <tbody>
+          <tr><td rowspan="2">Q1 · Sept–Nov</td><td>VP Technical</td><td>Get the ISC application in strong</td><td>All six sections drafted by Wk 8; reviewed by Grant/Shorts; submitted by Wk 11</td></tr>
+          <tr><td>VP Ops &amp; Finance</td><td>Diversify income before the DDF result lands</td><td>DDF submitted with sponsorship package attached; 1 in-kind hardware commitment secured</td></tr>
+          <tr><td rowspan="2">Q2 · Dec–Feb</td><td>VP Education</td><td>Convert fall interest into placed members</td><td>40+ members placed into a Sprint track by the December deadline</td></tr>
+          <tr><td>VP Communications</td><td>Build the owned channel</td><td>Newsletter live with 100+ subscribers; site content complete</td></tr>
+          <tr><td rowspan="2">Q3 · Mar–Apr</td><td>VP Technical</td><td>Submit and rehearse for competition</td><td>SC27 SCC + SCC Connect submitted; 2 graded mock competitions run</td></tr>
+          <tr><td>President</td><td>Hand over a stronger org than was inherited</td><td>12+ of 20 exec seats filled; transition manual updated continuously, not in April</td></tr>
+          <tr><td rowspan="1">Q4 · May–Aug</td><td>VP Technical / Research</td><td>Compete, and bank the results</td><td>ISC virtual round completed; 4+ Research Branch write-ups published for the year</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="s45">
+    <div class="sec-head"><div class="kicker">45 · Stretch</div><h2>Additional competitions worth investigating</h2></div>
+    <p class="col">Beyond ISC, SC27, and SCC Connect (§09), one more is worth a research pass before next year's plan is written — this one is flagged as unverified, deliberately, rather than asserted as fact.</p>
+    <div class="flags">
+      <div class="flag">
+        <div class="flag-tag">Verify</div>
+        <div class="flag-body">
+          <div class="flag-title">The ASC Student Supercomputer Challenge</div>
+          <p>An international student cluster competition organised out of China, with a public registration process that has in past years drawn universities worldwide. Confirm current eligibility for a Canadian team, the travel and cost implications if selected for the onsite round, and whether a virtual or preliminary track exists before committing any planning time to it. Worth a single research pass by the Director of Research in the spring, not a fall priority.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="s46">
+    <div class="sec-head"><div class="kicker">46 · Synthesis</div><h2>If you read nothing else</h2></div>
+    <ol class="col">
+      <li><strong>Watch isc-hpc.com from 1 August.</strong> It's the only competition entry available before March, and it's free to enter.</li>
+      <li><strong>Post all twenty core seats, not three</strong> — Finance, Sponsorship, Consulting, Marketing, Content, Events, and DEI are real jobs for Commerce, Arts, and Law students who currently assume this club isn't for them.</li>
+      <li><strong>Run the Sprint Model exactly as the grad mentors designed it</strong> — it already works, and it's already built to feed this year's competition prep.</li>
+      <li><strong>Pitch one design team and one first-year course as compute clients this term</strong> — the single highest-leverage strategic move in this whole plan, and it only needs one warm conversation to start.</li>
+      <li><strong>Budget as if the Dean's Fund gives you 40% of what you ask for</strong>, because the data says it will, and build the year so nothing breaks if it does.</li>
+    </ol>
+  </section>
+</div>
+
+</body></html>

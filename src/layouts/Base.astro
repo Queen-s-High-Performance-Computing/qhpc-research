@@ -1,0 +1,49 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  active?: string;
+}
+
+const { title, description = 'QHPC Research — Proposals.', active = '' } = Astro.props;
+const navItems = [
+  { href: '/proposals/', label: 'Proposals', key: 'proposals' },
+  { href: '/repository/', label: 'Repository', key: 'repository' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <meta name="description" content={description} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="/proposals/">QHPC<em>Research</em></a>
+        <nav class="nav" aria-label="Main">
+          {navItems.map((item) => (
+            <a href={item.href} aria-current={active === item.key ? 'page' : undefined}>{item.label}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-main">
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>QHPC Research — Proposals.</span>
+        <span>Queen's University · Kingston, ON</span>
+      </div>
+    </footer>
+  </body>
+</html>

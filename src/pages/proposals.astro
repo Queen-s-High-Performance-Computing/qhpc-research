@@ -1,0 +1,37 @@
+---
+import Base from '../layouts/Base.astro';
+
+const proposals = [
+  { href: '/proposals/proposal-7.html', title: '2026–27 Comprehensive Operating Plan', subtitle: 'The complete operating plan for the year.', newTab: true },
+  { href: '/updating/', title: 'Research & Project Handbook', subtitle: 'Core research and project operations handbook.', newTab: false },
+  { href: '/updating/', title: 'Research Handbook · Volume II — Advanced', subtitle: 'Advanced & frontier research handbook.', newTab: false },
+  { href: '/updating/', title: 'Zero-GPU / Single-Node Track', subtitle: 'The CPU-only research track handbook.', newTab: false },
+  { href: '/updating/', title: 'Leadership Playbook 2026–27', subtitle: 'Getting a QHPC paper into CUCAI and QMIND next year.', newTab: false },
+];
+---
+
+<Base title="QHPC Research — Proposals" active="proposals">
+  <div class="library-head">
+    <h1>Proposals</h1>
+    <p>
+      Standalone self-contained documents — handbooks, operating plans, and the pitch.
+    </p>
+  </div>
+
+  <h2 class="section-label">Standalone Documents</h2>
+  {
+    proposals.map((p) => (
+      <div class="artifact-card">
+        <h3>{p.title}</h3>
+        <p>{p.subtitle}</p>
+        <div class="artifact-links">
+          {p.newTab ? (
+            <a href={p.href} target="_blank" rel="noopener">Open document →</a>
+          ) : (
+            <a href={p.href}>Open document →</a>
+          )}
+        </div>
+      </div>
+    ))
+  }
+</Base>

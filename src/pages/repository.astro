@@ -1,0 +1,198 @@
+---
+import Layout from '../layouts/Base.astro';
+let repoTree = { repo: '', branch: '', tree: [] };
+try {
+  repoTree = await import('../data/github-repo-tree.json');
+} catch {
+  // File doesn't exist locally (no GITHUB_TOKEN)
+}
+---
+
+<Layout title="Repository Browser — QHPC Research">
+  <main class="container">
+    <header class="page-header">
+      <h1>Repository Browser</h1>
+      <p class="subtitle">
+        <code>Queen-s-High-Performance-Computing/2025-2026_teams_files</code> @ <code>main</code>
+        <span class="badge private">Private</span>
+      </p>
+      <p class="note">
+        Fetched at build time via GitHub API. Links require repository access.
+      </p>
+    </header>
+
+    <div class="tree-wrapper">
+      <tree-view data-tree={JSON.stringify(repoTree.tree)}></tree-view>
+    </div>
+
+    <style>
+      .page-header {
+        margin-bottom: 2rem;
+      }
+      .subtitle {
+        color: var(--muted);
+        font-size: 0.95rem;
+        margin-top: 0.5rem;
+      }
+      .badge {
+        display: inline-block;
+        padding: 0.15rem 0.5rem;
+        border-radius: 9999px;
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        margin-left: 0.75rem;
+      }
+      .badge.private {
+        background: var(--accent-bg);
+        color: var(--accent);
+        border: 1px solid var(--accent-border);
+      }
+      .note {
+        margin-top: 1rem;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+
+      .tree-wrapper {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 0.875rem;
+        line-height: 1.6;
+      }
+      .tree-node {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.15rem 0;
+      }
+      .tree-node.tree > .tree-children {
+        margin-left: 1.5rem;
+        border-left: 1px solid var(--border);
+        padding-left: 0.75rem;
+      }
+      .tree-icon {
+        width: 1.25rem;
+        text-align: center;
+        color: var(--muted);
+      }
+      .tree-name {
+        flex: 1;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .tree-name a {
+        color: var(--fg);
+        text-decoration: none;
+      }
+      .tree-name a:hover {
+        text-decoration: underline;
+        color: var(--accent);
+      }
+      .tree-size {
+        color: var(--muted);
+        font-size: 0.75rem;
+        white-space: nowrap;
+      }
+      .tree-toggle {
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: var(--muted);
+        padding: 0.1rem 0.3rem;
+        border-radius: 0.25rem;
+        font-size: 0.75rem;
+        line-height: 1;
+      }
+      .tree-toggle:hover {
+        background: var(--accent-bg);
+        color: var(--accent);
+      }
+      .tree-toggle:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .collapsed > .tree-children {
+        display: none;
+      }
+    </style>
+  </main>
+</Layout>
+
+<script>
+  function formatBytes(bytes) {
+    if (bytes < 1024) return `${bytes} B`;
+    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+    return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+  }
+
+  class TreeView extends HTMLElement {
+    constructor() {
+      super();
+      this.attachShadow({ mode: 'open' });
+    }
+
+    connectedCallback() {
+      const tree = JSON.parse(this.getAttribute('data-tree') || '[]');
+      this.render(tree);
+      this.addEventListeners();
+    }
+
+    render(nodes, depth = 0) {
+      this.shadowRoot.innerHTML = `
+        <style>
+          .tree-node { display: flex; align-items: center; gap: 0.5rem; padding: 0.15rem 0; }
+          .tree-node.tree > .tree-children { margin-left: 1.5rem; border-left: 1px solid var(--border, #e5e5e5); padding-left: 0.75rem; }
+          .tree-icon { width: 1.25rem; text-align: center; color: var(--muted, #888); }
+          .tree-name { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+          .tree-name a { color: var(--fg, #111); text-decoration: none; }
+          .tree-name a:hover { text-decoration: underline; color: var(--accent, #0066cc); }
+          .tree-size { color: var(--muted, #888); font-size: 0.75rem; white-space: nowrap; }
+          .tree-toggle { background: none; border: none; cursor: pointer; color: var(--muted, #888); padding: 0.1rem 0.3rem; border-radius: 0.25rem; font-size: 0.75rem; line-height: 1; }
+          .tree-toggle:hover { background: var(--accent-bg, #f0f0f0); color: var(--accent, #0066cc); }
+          .collapsed > .tree-children { display: none; }
+        </style>
+        <div class="tree-root">${this.renderNodes(nodes)}</div>
+      `;
+    }
+
+    renderNodes(nodes) {
+      return nodes.map(node => {
+        const isTree = node.type === 'tree';
+        const hasChildren = isTree && node.children && node.children.length > 0;
+        const icon = isTree ? '📁' : '📄';
+        const size = node.size ? `<span class="tree-size">(${formatBytes(node.size)})</span>` : '';
+        const link = `https://github.com/Queen-s-High-Performance-Computing/2025-2026_teams_files/blob/main/${node.path}`;
+        const childrenHtml = hasChildren ? `<div class="tree-children">${this.renderNodes(node.children)}</div>` : '';
+        const toggle = hasChildren ? `<button class="tree-toggle" aria-expanded="true" aria-label="Toggle folder">▼</button>` : '<span class="tree-toggle" style="visibility:hidden">▼</span>';
+
+        return `
+          <div class="tree-node ${isTree ? 'tree' : ''}" data-path="${node.path}">
+            <span class="tree-icon">${icon}</span>
+            ${toggle}
+            <span class="tree-name"><a href="${link}" target="_blank" rel="noopener">${node.name}</a></span>
+            ${size}
+            ${childrenHtml}
+          </div>
+        `;
+      }).join('');
+    }
+
+    addEventListeners() {
+      this.shadowRoot.querySelectorAll('.tree-toggle').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          const node = e.target.closest('.tree-node');
+          if (node) {
+            node.classList.toggle('collapsed');
+            const expanded = !node.classList.contains('collapsed');
+            e.target.setAttribute('aria-expanded', expanded);
+            e.target.textContent = expanded ? '▼' : '▶';
+          }
+        });
+      });
+    }
+  }
+
+  customElements.define('tree-view', TreeView);
+</script>
